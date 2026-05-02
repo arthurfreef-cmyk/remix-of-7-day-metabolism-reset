@@ -102,16 +102,16 @@ const Index = () => {
             <div className="absolute -top-20 -left-20 w-72 h-72 bg-pink-glow/30 rounded-full blur-3xl" aria-hidden />
             <div className="absolute -bottom-20 -right-20 w-72 h-72 bg-primary-glow/30 rounded-full blur-3xl" aria-hidden />
 
-            <div className="relative grid md:grid-cols-2 gap-4 items-end">
+            <div className="relative grid md:grid-cols-2 gap-4 items-stretch min-h-[460px] md:min-h-[560px]">
               {/* Text */}
-              <div className="p-6 sm:p-10 pb-4 md:pb-10 text-white">
+              <div className="p-6 sm:p-10 pb-4 md:pb-10 text-white flex flex-col justify-center">
                 <div className="inline-flex items-center gap-2 bg-white/15 backdrop-blur text-white px-3 py-1 rounded-full text-[10px] sm:text-xs font-black mb-3 border border-white/20">
                   <Zap className="w-3.5 h-3.5 text-accent" /> MÉTODO EXCLUSIVO
                 </div>
                 <h2 className="text-xl sm:text-3xl lg:text-4xl font-black text-white leading-tight mb-4 tracking-tight">
                   Desafio do Jejum <span className="text-accent">5 em 7</span>
                 </h2>
-                <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black leading-[1.05] tracking-tight mb-4">
+                <h1 className="text-3xl sm:text-4xl lg:text-[2.75rem] font-black leading-[1.1] tracking-tight mb-4">
                   Por menos de <span className="text-accent">7 reais no mês</span> você pode <span className="text-accent">eliminar até 5 kg em 7 dias</span>, sem passar fome ou sentir fraqueza.
                 </h1>
                 <p className="text-sm sm:text-base text-white/90 mb-6 max-w-md">
@@ -124,13 +124,13 @@ const Index = () => {
               </div>
 
               {/* Doctor image */}
-              <div className="relative md:h-full flex items-end justify-center md:justify-end">
+              <div className="relative md:h-full flex items-end justify-center md:justify-end overflow-hidden">
                 <img
                   src={renanHero}
                   alt="Dr. Renan Botelho — especialista em emagrecimento feminino"
                   width={720}
                   height={720}
-                  className="relative w-full max-w-xs sm:max-w-sm md:max-w-none md:h-full md:w-auto object-contain object-bottom drop-shadow-2xl animate-scale-in"
+                  className="relative w-full max-w-xs sm:max-w-sm md:max-w-full md:h-full md:w-full object-contain object-bottom drop-shadow-2xl animate-scale-in"
                 />
                 <div className="absolute top-4 right-4 inline-flex items-center gap-1.5 bg-white text-pink-deep px-3 py-1 rounded-full text-[10px] sm:text-xs font-black shadow-lg">
                   <Stethoscope className="w-3.5 h-3.5" /> DR. RENAN BOTELHO
