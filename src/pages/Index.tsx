@@ -10,6 +10,9 @@ import heroImg from "@/assets/hero-transformation.jpg";
 import productImg from "@/assets/product-mockup.jpg";
 import renanHero from "@/assets/renan-hero.webp";
 import renanPerfil from "@/assets/renan-perfil.webp";
+import beforeAfter1 from "@/assets/before-after-1.jpg";
+import beforeAfter2 from "@/assets/before-after-2.jpg";
+import beforeAfter3 from "@/assets/before-after-3.jpg";
 import ExitPopup from "@/components/ExitPopup";
 
 const CHECKOUT_URL = "https://go.perfectpay.com.br/PPU38CQBC7U";
@@ -199,6 +202,53 @@ const Index = () => {
                   {t} <span className="text-pink">•</span>
                 </span>
               )))}
+            </div>
+          </div>
+
+          {/* Provas reais — Antes & Depois */}
+          <div className="mb-8">
+            <div className="flex items-center justify-center gap-2 mb-4">
+              <span className="inline-flex items-center gap-1.5 bg-pink/10 text-pink border border-pink/30 rounded-full px-3 py-1 text-[11px] font-black uppercase tracking-wide">
+                <Award className="w-3.5 h-3.5" /> Provas reais
+              </span>
+            </div>
+            <h3 className="text-center text-lg sm:text-2xl font-black mb-1">
+              Mulheres que <span className="text-pink">já transformaram</span> o corpo
+            </h3>
+            <p className="text-center text-xs sm:text-sm text-muted-foreground mb-5">
+              Resultados em poucas semanas seguindo o protocolo do Dr. Renan
+            </p>
+            <div className="grid grid-cols-3 gap-2 sm:gap-4 max-w-3xl mx-auto">
+              {[
+                { img: beforeAfter1, name: "Carla, 35", lost: "-6,2 kg", weeks: "3 semanas" },
+                { img: beforeAfter2, name: "Roseli, 42", lost: "-8,5 kg", weeks: "5 semanas" },
+                { img: beforeAfter3, name: "Letícia, 28", lost: "-5,1 kg", weeks: "7 dias + manutenção" },
+              ].map((p, i) => (
+                <div
+                  key={i}
+                  className="bg-card rounded-2xl overflow-hidden shadow-soft border border-border hover:shadow-card transition-shadow animate-fade-in"
+                  style={{ animationDelay: `${i * 100}ms` }}
+                >
+                  <div className="relative aspect-[4/5] bg-muted">
+                    <img
+                      src={p.img}
+                      alt={`Antes e depois de ${p.name} — ${p.lost}`}
+                      width={512}
+                      height={640}
+                      loading="lazy"
+                      decoding="async"
+                      className="w-full h-full object-cover"
+                    />
+                    <div className="absolute top-1.5 right-1.5 bg-success text-success-foreground text-[10px] sm:text-xs font-black px-1.5 sm:px-2 py-0.5 rounded-full shadow-md">
+                      {p.lost}
+                    </div>
+                  </div>
+                  <div className="p-2 sm:p-3 text-center">
+                    <p className="text-[11px] sm:text-sm font-bold leading-tight">{p.name}</p>
+                    <p className="text-[10px] sm:text-xs text-muted-foreground">{p.weeks}</p>
+                  </div>
+                </div>
+              ))}
             </div>
           </div>
 
