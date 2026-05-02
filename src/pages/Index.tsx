@@ -626,7 +626,7 @@ const Index = () => {
               {/* Price anchoring */}
               <div className="border-t border-border pt-5 mb-5">
                 <p className="text-base text-muted-foreground mb-2">
-                  De <span className="line-through">R$ 197,00</span> por
+                  De <span className="line-through">R$ 167,00</span> por
                 </p>
                 <div className="flex items-baseline justify-center gap-2 mb-1">
                   <span className="text-2xl sm:text-3xl font-bold text-primary">12x de</span>
