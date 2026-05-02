@@ -220,9 +220,9 @@ const Index = () => {
             </p>
             <div className="grid grid-cols-3 gap-2 sm:gap-4 max-w-3xl mx-auto">
               {[
-                { img: beforeAfter1, name: "Carla, 35", lost: "-6,2 kg", weeks: "3 semanas" },
-                { img: beforeAfter2, name: "Roseli, 42", lost: "-8,5 kg", weeks: "5 semanas" },
-                { img: beforeAfter3, name: "Letícia, 28", lost: "-5,1 kg", weeks: "7 dias + manutenção" },
+                { img: beforeAfter1, name: "Carla M.", city: "Belo Horizonte/MG", lost: "-6,2 kg", weeks: "3 semanas" },
+                { img: beforeAfter2, name: "Roseli A.", city: "Curitiba/PR", lost: "-8,5 kg", weeks: "5 semanas" },
+                { img: beforeAfter3, name: "Letícia S.", city: "Recife/PE", lost: "-5,1 kg", weeks: "7 dias" },
               ].map((p, i) => (
                 <div
                   key={i}
@@ -242,14 +242,25 @@ const Index = () => {
                     <div className="absolute top-1.5 right-1.5 bg-success text-success-foreground text-[10px] sm:text-xs font-black px-1.5 sm:px-2 py-0.5 rounded-full shadow-md">
                       {p.lost}
                     </div>
+                    <div className="absolute top-1.5 left-1.5 bg-black/60 backdrop-blur-sm text-white text-[9px] sm:text-[10px] font-bold px-1.5 py-0.5 rounded-md flex items-center gap-1">
+                      📱 Enviada pela cliente
+                    </div>
                   </div>
                   <div className="p-2 sm:p-3 text-center">
-                    <p className="text-[11px] sm:text-sm font-bold leading-tight">{p.name}</p>
-                    <p className="text-[10px] sm:text-xs text-muted-foreground">{p.weeks}</p>
+                    <p className="text-[11px] sm:text-sm font-bold leading-tight flex items-center justify-center gap-1">
+                      {p.name} <BadgeCheck className="w-3 h-3 text-doctor shrink-0" />
+                    </p>
+                    <p className="text-[9px] sm:text-[11px] text-muted-foreground flex items-center justify-center gap-1 leading-tight">
+                      <MapPin className="w-2.5 h-2.5" /> {p.city}
+                    </p>
+                    <p className="text-[10px] sm:text-xs text-pink font-semibold mt-0.5">{p.weeks}</p>
                   </div>
                 </div>
               ))}
             </div>
+            <p className="text-center text-[10px] sm:text-xs text-muted-foreground mt-3 max-w-md mx-auto">
+              📸 Fotos enviadas voluntariamente pelas alunas, com autorização de uso. Identidade preservada por iniciais.
+            </p>
           </div>
 
           {/* Instagram-style comments grid */}
