@@ -2,7 +2,8 @@ import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 import {
   Check, X, Zap, Shield, Clock, Star, Flame, Gift, AlertTriangle,
-  TrendingDown, Heart, Users, Award, ChevronRight, Stethoscope, BadgeCheck
+  TrendingDown, Heart, Users, Award, ChevronRight, Stethoscope, BadgeCheck,
+  Quote, MapPin, ThumbsUp, MessageCircle
 } from "lucide-react";
 import heroImg from "@/assets/hero-transformation.jpg";
 import productImg from "@/assets/product-mockup.jpg";
@@ -71,21 +72,23 @@ const Index = () => {
       </div>
 
       {/* HERO */}
-      <header className="bg-gradient-soft pt-8 sm:pt-12 pb-10 px-4">
-        <div className="max-w-3xl mx-auto text-center">
-          <div className="inline-flex items-center gap-2 bg-accent/20 text-primary-deep px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold mb-5">
+      <header className="bg-gradient-pink-soft pt-8 sm:pt-12 pb-10 px-4 relative overflow-hidden">
+        <div className="absolute -top-24 -left-24 w-80 h-80 bg-pink/20 rounded-full blur-3xl" aria-hidden />
+        <div className="absolute -bottom-24 -right-24 w-80 h-80 bg-pink-glow/30 rounded-full blur-3xl" aria-hidden />
+        <div className="max-w-3xl mx-auto text-center relative">
+          <div className="inline-flex items-center gap-2 bg-pink text-white px-4 py-1.5 rounded-full text-xs sm:text-sm font-black mb-5 shadow-soft animate-fade-in">
             <Zap className="w-4 h-4" /> DESAFIO JEJUM 5 EM 7
           </div>
-          <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black leading-[1.05] tracking-tight mb-5">
-            Elimine até <span className="text-primary">5kg em apenas 7 dias</span> mesmo que você já tenha tentado de tudo
+          <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black leading-[1.05] tracking-tight mb-5 animate-fade-in">
+            Elimine até <span className="text-pink">5kg em apenas 7 dias</span> mesmo que você já tenha tentado de tudo
           </h1>
           <p className="text-base sm:text-xl text-muted-foreground mb-7 max-w-2xl mx-auto">
             Descubra o método simples que está destravando o metabolismo de milhares de pessoas comuns — <strong className="text-foreground">sem dietas malucas, sem academia e sem passar fome.</strong>
           </p>
 
           <div className="relative max-w-md mx-auto mb-7">
-            <div className="absolute inset-0 bg-gradient-primary rounded-3xl blur-2xl opacity-30" aria-hidden />
-            <div className="relative rounded-3xl overflow-hidden bg-gradient-to-b from-doctor-soft to-background border-4 border-card shadow-card">
+            <div className="absolute inset-0 bg-gradient-pink rounded-3xl blur-2xl opacity-40" aria-hidden />
+            <div className="relative rounded-3xl overflow-hidden bg-gradient-to-b from-pink-soft to-background border-4 border-card shadow-card animate-scale-in">
               <img
                 src={renanHero}
                 alt="Dr. Renan Botelho — especialista em emagrecimento feminino"
@@ -93,7 +96,7 @@ const Index = () => {
                 height={720}
                 className="w-full h-auto"
               />
-              <div className="absolute top-3 left-3 inline-flex items-center gap-1.5 bg-doctor text-white px-3 py-1 rounded-full text-xs font-black shadow-lg">
+              <div className="absolute top-3 left-3 inline-flex items-center gap-1.5 bg-pink text-white px-3 py-1 rounded-full text-xs font-black shadow-lg">
                 <Stethoscope className="w-3.5 h-3.5" /> DR. RENAN BOTELHO
               </div>
             </div>
@@ -113,8 +116,8 @@ const Index = () => {
               { icon: TrendingDown, n: "1Mi+ kg", l: "Eliminados" },
               { icon: Star, n: "4.9/5", l: "Avaliação média" },
             ].map((s, i) => (
-              <div key={i} className="bg-card rounded-xl p-3 sm:p-4 shadow-soft">
-                <s.icon className="w-5 h-5 sm:w-6 sm:h-6 text-primary mx-auto mb-1" />
+              <div key={i} className="bg-card rounded-xl p-3 sm:p-4 shadow-soft border border-pink/15">
+                <s.icon className="w-5 h-5 sm:w-6 sm:h-6 text-pink mx-auto mb-1" />
                 <div className="font-black text-sm sm:text-xl">{s.n}</div>
                 <div className="text-[10px] sm:text-xs text-muted-foreground leading-tight">{s.l}</div>
               </div>
@@ -122,6 +125,112 @@ const Index = () => {
           </div>
         </div>
       </header>
+
+      {/* TESTIMONIALS — moved above identification */}
+      <section className="py-12 sm:py-16 px-4 bg-background">
+        <div className="max-w-5xl mx-auto">
+          <div className="text-center mb-8">
+            <div className="inline-flex items-center gap-2 bg-pink-soft text-pink-deep px-4 py-1.5 rounded-full text-xs sm:text-sm font-black mb-3">
+              <Heart className="w-4 h-4 fill-pink text-pink" /> RESULTADOS REAIS DE QUEM JÁ FEZ
+            </div>
+            <h2 className="text-2xl sm:text-4xl font-black mb-2">
+              Mais de <span className="text-pink">300.000 mulheres</span> já transformaram o corpo
+            </h2>
+            <div className="flex items-center justify-center gap-2 text-sm text-muted-foreground">
+              <div className="flex">
+                {[...Array(5)].map((_, j) => (
+                  <Star key={j} className="w-4 h-4 fill-accent text-accent" />
+                ))}
+              </div>
+              <span><strong className="text-foreground">4.9/5</strong> · 12.847 avaliações verificadas</span>
+            </div>
+          </div>
+
+          {/* Marquee proof bar */}
+          <div className="relative overflow-hidden mb-8 py-3 border-y border-border bg-pink-soft/40">
+            <div className="flex gap-8 animate-marquee whitespace-nowrap">
+              {[...Array(2)].flatMap((_, k) => [
+                "🔥 Carla M. eliminou 4kg em 6 dias",
+                "💜 Ana P. perdeu 6cm de cintura",
+                "✨ Juliana R. dormiu melhor já no 2º dia",
+                "🎉 Patricia S. eliminou 5kg em 7 dias",
+                "💪 Renata L. recuperou energia em 3 dias",
+                "🌟 Mariana T. acabou com a compulsão",
+              ].map((t, i) => (
+                <span key={`${k}-${i}`} className="text-sm font-semibold text-foreground/80">
+                  {t} <span className="text-pink">•</span>
+                </span>
+              )))}
+            </div>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-4">
+            {[
+              {
+                n: "Carla Mendes", c: "São Paulo, SP", d: "há 3 dias",
+                t: "Gente, eu chorei. Perdi 4kg em 6 dias sem passar fome nenhuma. Já tinha tentado TUDO, até remédio. Esse foi o único que funcionou de verdade.",
+                kg: "-4kg", days: "6 dias",
+                color: "from-pink to-pink-glow",
+              },
+              {
+                n: "Juliana Ribeiro", c: "Belo Horizonte, MG", d: "há 1 semana",
+                t: "Foi a primeira vez que algo realmente funcionou pra mim. A barriga começou a sumir já no terceiro dia, parecia mentira. Recomendo de olhos fechados! 💜",
+                kg: "-3,5kg", days: "7 dias",
+                color: "from-primary to-primary-glow",
+              },
+              {
+                n: "Renata Souza", c: "Curitiba, PR", d: "há 2 semanas",
+                t: "Minha barriga começou a sumir já no terceiro dia. O cardápio é simples, sem complicação. Voltei a usar roupas que estavam guardadas há 2 anos!",
+                kg: "-5kg", days: "7 dias",
+                color: "from-accent to-accent-glow",
+              },
+            ].map((d, i) => (
+              <div key={i} className="bg-card rounded-2xl p-5 shadow-card border border-border relative animate-fade-in hover:scale-[1.02] transition-transform">
+                <Quote className="absolute top-4 right-4 w-8 h-8 text-pink/15" />
+                <div className="flex gap-0.5 mb-3">
+                  {[...Array(5)].map((_, j) => (
+                    <Star key={j} className="w-4 h-4 fill-accent text-accent" />
+                  ))}
+                </div>
+                <div className="flex gap-2 mb-3">
+                  <span className="inline-flex items-center gap-1 bg-success/15 text-success px-2 py-0.5 rounded-full text-xs font-black">
+                    <TrendingDown className="w-3 h-3" /> {d.kg}
+                  </span>
+                  <span className="inline-flex items-center gap-1 bg-pink-soft text-pink-deep px-2 py-0.5 rounded-full text-xs font-black">
+                    <Clock className="w-3 h-3" /> {d.days}
+                  </span>
+                </div>
+                <p className="text-sm sm:text-[15px] mb-4 leading-relaxed">"{d.t}"</p>
+                <div className="flex items-center gap-3 pt-3 border-t border-border">
+                  <div className={`w-10 h-10 rounded-full bg-gradient-to-br ${d.color} text-white flex items-center justify-center font-black text-sm shrink-0`}>
+                    {d.n[0]}
+                  </div>
+                  <div className="min-w-0 flex-1">
+                    <div className="flex items-center gap-1">
+                      <span className="font-bold text-sm truncate">{d.n}</span>
+                      <BadgeCheck className="w-4 h-4 text-doctor shrink-0" />
+                    </div>
+                    <div className="text-[11px] text-muted-foreground flex items-center gap-1">
+                      <MapPin className="w-3 h-3" /> {d.c} · {d.d}
+                    </div>
+                  </div>
+                </div>
+                <div className="flex items-center gap-3 mt-3 text-xs text-muted-foreground">
+                  <span className="inline-flex items-center gap-1"><ThumbsUp className="w-3 h-3" /> {120 + i * 47}</span>
+                  <span className="inline-flex items-center gap-1"><MessageCircle className="w-3 h-3" /> {18 + i * 6}</span>
+                  <span className="ml-auto inline-flex items-center gap-1 text-success font-semibold">
+                    <Check className="w-3 h-3" /> Compra verificada
+                  </span>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <p className="text-center text-xs text-muted-foreground mt-6">
+            * Resultados podem variar de pessoa para pessoa. Depoimentos reais de clientes que seguiram o protocolo completo.
+          </p>
+        </div>
+      </section>
 
       {/* IDENTIFICATION */}
       <section className="py-12 sm:py-16 px-4 bg-background">
