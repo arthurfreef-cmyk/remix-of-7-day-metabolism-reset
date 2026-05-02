@@ -420,6 +420,10 @@ const Index = () => {
               </div>
             </div>
           </div>
+
+          <div className="max-w-md mx-auto mt-10">
+            <CTAButton>COMEÇAR COM O DR. RENAN</CTAButton>
+          </div>
         </div>
       </section>
 
