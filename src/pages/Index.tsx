@@ -15,7 +15,6 @@ import beforeAfter2 from "@/assets/before-after-2.jpg";
 import beforeAfter3 from "@/assets/before-after-3.jpg";
 import ExitPopup from "@/components/ExitPopup";
 import StickyCTA from "@/components/StickyCTA";
-import SalesNotifications from "@/components/SalesNotifications";
 
 const CHECKOUT_URL = "https://go.perfectpay.com.br/PPU38CQBC7U";
 
@@ -72,7 +71,6 @@ const Index = () => {
     <div className="min-h-screen bg-background text-foreground">
       <ExitPopup />
       <StickyCTA />
-      <SalesNotifications />
       {/* Top fixed banner */}
       <div className="sticky top-0 z-50 bg-gradient-banner text-primary-foreground py-2 px-3 text-center text-xs sm:text-sm font-semibold overflow-hidden">
         <div className="flex items-center justify-center gap-2 flex-wrap">
@@ -94,13 +92,13 @@ const Index = () => {
             <div className="relative h-8 sm:h-9 bg-muted rounded-full overflow-hidden border border-border shadow-inner">
               <div
                 className="absolute inset-y-0 left-0 bg-gradient-to-r from-pink-deep via-pink to-pink-glow flex items-center justify-between px-3 sm:px-4 animate-fade-in"
-                style={{ width: "87%" }}
+                style={{ width: "92%" }}
               >
                 <span className="text-[10px] sm:text-xs font-black text-white tracking-wider">
                   1º LOTE
                 </span>
                 <span className="text-[10px] sm:text-xs font-black text-white tracking-wider">
-                  87% VENDIDO
+                  92% VENDIDO
                 </span>
               </div>
             </div>
