@@ -130,6 +130,9 @@ const Index = () => {
                   alt="Dr. Renan Botelho — especialista em emagrecimento feminino"
                   width={720}
                   height={720}
+                  loading="eager"
+                  fetchPriority="high"
+                  decoding="async"
                   className="relative w-full max-w-xs sm:max-w-sm md:max-w-full md:h-full md:w-full object-contain object-bottom drop-shadow-2xl animate-scale-in"
                 />
                 <div className="absolute top-4 right-4 inline-flex items-center gap-1.5 bg-white text-pink-deep px-3 py-1 rounded-full text-[10px] sm:text-xs font-black shadow-lg">
@@ -407,6 +410,7 @@ const Index = () => {
                   src={renanPerfil}
                   alt="Dr. Renan Botelho — perfil"
                   loading="lazy"
+                  decoding="async"
                   width={720}
                   height={760}
                   className="w-full h-auto max-w-sm mx-auto"
