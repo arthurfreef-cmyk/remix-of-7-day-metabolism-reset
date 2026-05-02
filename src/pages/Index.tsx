@@ -105,9 +105,12 @@ const Index = () => {
             <div className="relative grid md:grid-cols-2 gap-4 items-end">
               {/* Text */}
               <div className="p-6 sm:p-10 pb-4 md:pb-10 text-white">
-                <div className="inline-flex items-center gap-2 bg-white/15 backdrop-blur text-white px-3 py-1 rounded-full text-[10px] sm:text-xs font-black mb-4 border border-white/20">
-                  <Zap className="w-3.5 h-3.5 text-accent" /> DESAFIO JEJUM 5 EM 7
+                <div className="inline-flex items-center gap-2 bg-white/15 backdrop-blur text-white px-3 py-1 rounded-full text-[10px] sm:text-xs font-black mb-3 border border-white/20">
+                  <Zap className="w-3.5 h-3.5 text-accent" /> MÉTODO EXCLUSIVO
                 </div>
+                <h2 className="text-xl sm:text-3xl lg:text-4xl font-black text-white leading-tight mb-4 tracking-tight">
+                  Desafio do Jejum <span className="text-accent">5 em 7</span>
+                </h2>
                 <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black leading-[1.05] tracking-tight mb-4">
                   Por menos de <span className="text-accent">7 reais no mês</span> você pode <span className="text-accent">eliminar até 5 kg em 7 dias</span>, sem passar fome ou sentir fraqueza.
                 </h1>
