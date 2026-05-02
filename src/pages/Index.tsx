@@ -72,51 +72,77 @@ const Index = () => {
       </div>
 
       {/* HERO */}
-      <header className="bg-gradient-pink-soft pt-8 sm:pt-12 pb-10 px-4 relative overflow-hidden">
-        <div className="absolute -top-24 -left-24 w-80 h-80 bg-pink/20 rounded-full blur-3xl" aria-hidden />
-        <div className="absolute -bottom-24 -right-24 w-80 h-80 bg-pink-glow/30 rounded-full blur-3xl" aria-hidden />
-        <div className="max-w-3xl mx-auto text-center relative">
-          <div className="inline-flex items-center gap-2 bg-pink text-white px-4 py-1.5 rounded-full text-xs sm:text-sm font-black mb-5 shadow-soft animate-fade-in">
-            <Zap className="w-4 h-4" /> DESAFIO JEJUM 5 EM 7
-          </div>
-          <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black leading-[1.05] tracking-tight mb-5 animate-fade-in">
-            Elimine até <span className="text-pink">5kg em apenas 7 dias</span> mesmo que você já tenha tentado de tudo
-          </h1>
-          <p className="text-base sm:text-xl text-muted-foreground mb-7 max-w-2xl mx-auto">
-            Descubra o método simples que está destravando o metabolismo de milhares de pessoas comuns — <strong className="text-foreground">sem dietas malucas, sem academia e sem passar fome.</strong>
-          </p>
-
-          <div className="relative max-w-md mx-auto mb-7">
-            <div className="absolute inset-0 bg-gradient-pink rounded-3xl blur-2xl opacity-40" aria-hidden />
-            <div className="relative rounded-3xl overflow-hidden bg-gradient-to-b from-pink-soft to-background border-4 border-card shadow-card animate-scale-in">
-              <img
-                src={renanHero}
-                alt="Dr. Renan Botelho — especialista em emagrecimento feminino"
-                width={720}
-                height={720}
-                className="w-full h-auto"
-              />
-              <div className="absolute top-3 left-3 inline-flex items-center gap-1.5 bg-pink text-white px-3 py-1 rounded-full text-xs font-black shadow-lg">
-                <Stethoscope className="w-3.5 h-3.5" /> DR. RENAN BOTELHO
+      <header className="bg-background pt-4 sm:pt-6 pb-10 px-4">
+        <div className="max-w-5xl mx-auto">
+          {/* Lote progress bar */}
+          <div className="mb-5">
+            <div className="text-center mb-2">
+              <span className="text-xs sm:text-sm font-black tracking-widest text-foreground/80">
+                PRIMEIRO LOTE
+              </span>
+            </div>
+            <div className="relative h-8 sm:h-9 bg-muted rounded-full overflow-hidden border border-border shadow-inner">
+              <div
+                className="absolute inset-y-0 left-0 bg-gradient-to-r from-pink-deep via-pink to-pink-glow flex items-center justify-between px-3 sm:px-4 animate-fade-in"
+                style={{ width: "87%" }}
+              >
+                <span className="text-[10px] sm:text-xs font-black text-white tracking-wider">
+                  1º LOTE
+                </span>
+                <span className="text-[10px] sm:text-xs font-black text-white tracking-wider">
+                  87% VENDIDO
+                </span>
               </div>
             </div>
           </div>
 
-          <div className="max-w-md mx-auto mb-4">
-            <CTAButton large>QUERO EMAGRECER 5KG EM 7 DIAS</CTAButton>
+          {/* Hero card — gradient pink → purple with doctor */}
+          <div className="relative rounded-3xl overflow-hidden shadow-card bg-gradient-to-br from-pink via-pink-deep to-primary animate-fade-in">
+            <div className="absolute -top-20 -left-20 w-72 h-72 bg-pink-glow/30 rounded-full blur-3xl" aria-hidden />
+            <div className="absolute -bottom-20 -right-20 w-72 h-72 bg-primary-glow/30 rounded-full blur-3xl" aria-hidden />
+
+            <div className="relative grid md:grid-cols-2 gap-4 items-end">
+              {/* Text */}
+              <div className="p-6 sm:p-10 pb-4 md:pb-10 text-white">
+                <div className="inline-flex items-center gap-2 bg-white/15 backdrop-blur text-white px-3 py-1 rounded-full text-[10px] sm:text-xs font-black mb-4 border border-white/20">
+                  <Zap className="w-3.5 h-3.5 text-accent" /> DESAFIO JEJUM 5 EM 7
+                </div>
+                <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black leading-[1.05] tracking-tight mb-4">
+                  Por menos de <span className="text-accent">7 reais no mês</span> você pode <span className="text-accent">eliminar até 5 kg em 7 dias</span>, sem passar fome ou sentir fraqueza.
+                </h1>
+                <p className="text-sm sm:text-base text-white/90 mb-6 max-w-md">
+                  Emagrecer rápido não é sobre sacrifício… é sobre <strong className="text-white">ativar o poder natural do seu metabolismo</strong> sem sentir fome ou fazer exercícios.
+                </p>
+                <CTAButton large>QUERO ELIMINAR 5KG EM 7 DIAS</CTAButton>
+                <p className="text-[11px] sm:text-xs text-white/80 mt-3">
+                  ✅ Acesso imediato • 🔒 Pagamento seguro • 💸 7 dias de garantia
+                </p>
+              </div>
+
+              {/* Doctor image */}
+              <div className="relative md:h-full flex items-end justify-center md:justify-end">
+                <img
+                  src={renanHero}
+                  alt="Dr. Renan Botelho — especialista em emagrecimento feminino"
+                  width={720}
+                  height={720}
+                  className="relative w-full max-w-xs sm:max-w-sm md:max-w-none md:h-full md:w-auto object-contain object-bottom drop-shadow-2xl animate-scale-in"
+                />
+                <div className="absolute top-4 right-4 inline-flex items-center gap-1.5 bg-white text-pink-deep px-3 py-1 rounded-full text-[10px] sm:text-xs font-black shadow-lg">
+                  <Stethoscope className="w-3.5 h-3.5" /> DR. RENAN BOTELHO
+                </div>
+              </div>
+            </div>
           </div>
-          <p className="text-xs sm:text-sm text-muted-foreground">
-            ✅ Acesso imediato • 🔒 Pagamento seguro • 💸 7 dias de garantia
-          </p>
 
           {/* Social proof */}
-          <div className="grid grid-cols-3 gap-3 sm:gap-6 mt-10 max-w-2xl mx-auto">
+          <div className="grid grid-cols-3 gap-3 sm:gap-6 mt-8 max-w-2xl mx-auto">
             {[
               { icon: Users, n: "300mil+", l: "Pessoas impactadas" },
               { icon: TrendingDown, n: "1Mi+ kg", l: "Eliminados" },
               { icon: Star, n: "4.9/5", l: "Avaliação média" },
             ].map((s, i) => (
-              <div key={i} className="bg-card rounded-xl p-3 sm:p-4 shadow-soft border border-pink/15">
+              <div key={i} className="bg-card rounded-xl p-3 sm:p-4 shadow-soft border border-pink/15 text-center">
                 <s.icon className="w-5 h-5 sm:w-6 sm:h-6 text-pink mx-auto mb-1" />
                 <div className="font-black text-sm sm:text-xl">{s.n}</div>
                 <div className="text-[10px] sm:text-xs text-muted-foreground leading-tight">{s.l}</div>
