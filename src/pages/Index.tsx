@@ -103,7 +103,7 @@ const Index = () => {
           </div>
 
           <div className="max-w-md mx-auto mb-4">
-            <CTAButton large>QUERO COMEÇAR POR R$47</CTAButton>
+            <CTAButton large>QUERO EMAGRECER 5KG EM 7 DIAS</CTAButton>
           </div>
           <p className="text-xs sm:text-sm text-muted-foreground">
             ✅ Acesso imediato • 🔒 Pagamento seguro • 💸 7 dias de garantia
@@ -461,7 +461,7 @@ const Index = () => {
               <Countdown />
             </div>
 
-            <CTAButton large>QUERO ACESSAR AGORA</CTAButton>
+            <CTAButton large>QUERO EMAGRECER 5KG EM 7 DIAS</CTAButton>
             <p className="text-xs text-muted-foreground mt-3">🔒 Compra 100% segura</p>
           </div>
         </div>
