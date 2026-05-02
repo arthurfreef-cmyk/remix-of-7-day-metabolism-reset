@@ -14,6 +14,8 @@ import beforeAfter1 from "@/assets/before-after-1.jpg";
 import beforeAfter2 from "@/assets/before-after-2.jpg";
 import beforeAfter3 from "@/assets/before-after-3.jpg";
 import ExitPopup from "@/components/ExitPopup";
+import StickyCTA from "@/components/StickyCTA";
+import SalesNotifications from "@/components/SalesNotifications";
 
 const CHECKOUT_URL = "https://go.perfectpay.com.br/PPU38CQBC7U";
 
@@ -69,6 +71,8 @@ const Index = () => {
   return (
     <div className="min-h-screen bg-background text-foreground">
       <ExitPopup />
+      <StickyCTA />
+      <SalesNotifications />
       {/* Top fixed banner */}
       <div className="sticky top-0 z-50 bg-gradient-banner text-primary-foreground py-2 px-3 text-center text-xs sm:text-sm font-semibold overflow-hidden">
         <div className="flex items-center justify-center gap-2 flex-wrap">
@@ -823,7 +827,7 @@ const Index = () => {
       </section>
 
       <footer className="py-8 px-4 bg-background border-t border-border">
-        <div className="max-w-3xl mx-auto text-center text-xs text-muted-foreground space-y-1.5">
+        <div className="max-w-3xl mx-auto text-center text-xs text-muted-foreground space-y-1.5 pb-20 sm:pb-0">
           <p className="font-bold text-foreground">Desafio Jejum 5 em 7 — Dr. Renan Botelho</p>
           <p>CNPJ 48.231.704/0001-58 · Suporte: contato@desafiojejumrenan.store</p>
           <p>
