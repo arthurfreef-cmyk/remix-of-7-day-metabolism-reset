@@ -708,7 +708,7 @@ const Index = () => {
                 <Countdown />
               </div>
 
-              <CTAButton large>QUERO ENTRAR NO DESAFIO</CTAButton>
+              <CTAButton large>COMEÇAR AGORA E ELIMINAR ATÉ 5KG</CTAButton>
               <p className="text-xs text-muted-foreground mt-3">🔒 Compra 100% segura • Acesso imediato</p>
             </div>
           </div>
