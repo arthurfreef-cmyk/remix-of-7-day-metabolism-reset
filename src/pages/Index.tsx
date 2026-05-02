@@ -10,6 +10,7 @@ import heroImg from "@/assets/hero-transformation.jpg";
 import productImg from "@/assets/product-mockup.jpg";
 import renanHero from "@/assets/renan-hero.webp";
 import renanPerfil from "@/assets/renan-perfil.webp";
+import ExitPopup from "@/components/ExitPopup";
 
 const CHECKOUT_URL = "https://go.perfectpay.com.br/PPU38CQBC7U";
 
@@ -64,6 +65,7 @@ const Countdown = () => {
 const Index = () => {
   return (
     <div className="min-h-screen bg-background text-foreground">
+      <ExitPopup />
       {/* Top fixed banner */}
       <div className="sticky top-0 z-50 bg-gradient-banner text-primary-foreground py-2 px-3 text-center text-xs sm:text-sm font-semibold overflow-hidden">
         <div className="flex items-center justify-center gap-2 flex-wrap">
