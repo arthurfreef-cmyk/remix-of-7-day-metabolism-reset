@@ -43,6 +43,11 @@ export default {
           glow: "hsl(var(--accent-glow))",
         },
         success: "hsl(var(--success))",
+        doctor: {
+          DEFAULT: "hsl(var(--doctor))",
+          deep: "hsl(var(--doctor-deep))",
+          soft: "hsl(var(--doctor-soft))",
+        },
         popover: {
           DEFAULT: "hsl(var(--popover))",
           foreground: "hsl(var(--popover-foreground))",
