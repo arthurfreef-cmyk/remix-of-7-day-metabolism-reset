@@ -701,6 +701,29 @@ const Index = () => {
       </section>
 
       {/* FOOTER */}
+      {/* MINIMAL REASSURANCE */}
+      <section className="py-12 sm:py-16 px-4 bg-background border-t border-border">
+        <div className="max-w-3xl mx-auto">
+          <div className="grid sm:grid-cols-3 gap-6 sm:gap-10 text-center">
+            <div className="flex flex-col items-center">
+              <Shield className="w-8 h-8 text-primary mb-3" strokeWidth={1.5} />
+              <p className="font-bold text-sm sm:text-base">Garantia de 7 dias</p>
+              <p className="text-xs sm:text-sm text-muted-foreground mt-1">100% do dinheiro de volta, sem perguntas.</p>
+            </div>
+            <div className="flex flex-col items-center">
+              <Zap className="w-8 h-8 text-primary mb-3" strokeWidth={1.5} />
+              <p className="font-bold text-sm sm:text-base">Acesso imediato</p>
+              <p className="text-xs sm:text-sm text-muted-foreground mt-1">Login enviado por e-mail logo após a compra.</p>
+            </div>
+            <div className="flex flex-col items-center">
+              <Clock className="w-8 h-8 text-primary mb-3" strokeWidth={1.5} />
+              <p className="font-bold text-sm sm:text-base">1 ano de acesso</p>
+              <p className="text-xs sm:text-sm text-muted-foreground mt-1">Estude no seu ritmo, quando e onde quiser.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <footer className="py-8 px-4 bg-background border-t border-border">
         <div className="max-w-3xl mx-auto text-center text-xs text-muted-foreground space-y-2">
           <p className="font-bold text-foreground">Desafio Jejum 5 em 7</p>
