@@ -142,7 +142,7 @@ const Index = () => {
           {/* Social proof */}
           <div className="grid grid-cols-3 gap-3 sm:gap-6 mt-8 max-w-2xl mx-auto">
             {[
-              { icon: Users, n: "68mil+", l: "Pessoas impactadas" },
+              { icon: Users, n: "300mil+", l: "Mulheres com resultado" },
               { icon: TrendingDown, n: "210mil kg", l: "Eliminados" },
               { icon: Star, n: "4.9/5", l: "Avaliação média" },
             ].map((s, i) => (
