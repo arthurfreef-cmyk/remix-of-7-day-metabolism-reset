@@ -135,6 +135,8 @@ All colors MUST be HSL.
   .bg-gradient-cta { background: var(--gradient-cta); }
   .bg-gradient-soft { background: var(--gradient-soft); }
   .bg-gradient-banner { background: var(--gradient-banner); }
+  .bg-gradient-pink { background: var(--gradient-pink); }
+  .bg-gradient-pink-soft { background: var(--gradient-pink-soft); }
   .shadow-cta { box-shadow: var(--shadow-cta); }
   .shadow-soft { box-shadow: var(--shadow-soft); }
   .shadow-card { box-shadow: var(--shadow-card); }
