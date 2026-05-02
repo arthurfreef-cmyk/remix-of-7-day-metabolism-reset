@@ -3,7 +3,8 @@ import { Button } from "@/components/ui/button";
 import {
   Check, X, Zap, Shield, Clock, Star, Flame, Gift, AlertTriangle,
   TrendingDown, Heart, Users, Award, ChevronRight, Stethoscope, BadgeCheck,
-  Quote, MapPin, ThumbsUp, MessageCircle, Instagram
+  Quote, MapPin, ThumbsUp, MessageCircle, Instagram,
+  Battery, Ban, TrendingUp, Utensils, Headphones, ClipboardList
 } from "lucide-react";
 import heroImg from "@/assets/hero-transformation.jpg";
 import productImg from "@/assets/product-mockup.jpg";
@@ -446,44 +447,102 @@ const Index = () => {
       </section>
 
       {/* SOLUTION */}
-      <section className="py-12 sm:py-16 px-4 bg-gradient-primary text-primary-foreground">
-        <div className="max-w-3xl mx-auto text-center">
-          <div className="inline-flex items-center gap-2 bg-accent text-accent-foreground px-4 py-1.5 rounded-full text-xs sm:text-sm font-black mb-4">
-            <Flame className="w-4 h-4" /> A SOLUÇÃO
+      <section className="py-12 sm:py-20 px-4 bg-background">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-10">
+            <div className="inline-flex items-center gap-2 bg-accent text-accent-foreground px-4 py-1.5 rounded-full text-xs sm:text-sm font-black mb-4">
+              <Flame className="w-4 h-4" /> A SOLUÇÃO
+            </div>
+            <h2 className="text-2xl sm:text-4xl lg:text-5xl font-black leading-tight tracking-tight">
+              O Que Você Vai Conseguir em <span className="text-pink">Apenas 7 Dias</span>
+            </h2>
+            <p className="text-base sm:text-lg text-muted-foreground mt-3 max-w-2xl mx-auto">
+              Tudo que vem com o <strong className="text-foreground">Desafio Jejum 5 em 7</strong> ao garantir seu acesso hoje.
+            </p>
           </div>
-          <h2 className="text-3xl sm:text-5xl font-black leading-tight mb-4">
-            DESAFIO JEJUM 5 EM 7
-          </h2>
-          <p className="text-lg sm:text-xl opacity-95 mb-8">
-            Um método simples, direto e testado pra <strong>destravar seu metabolismo em apenas 7 dias.</strong>
-          </p>
 
-          <div className="bg-card text-card-foreground rounded-2xl p-6 sm:p-8 shadow-card text-left">
-            <h3 className="text-xl sm:text-2xl font-black mb-5 text-center">📦 O que você vai receber:</h3>
-            <ul className="space-y-3 mb-6">
-              {[
-                "Protocolo completo de 7 dias",
-                "Passo a passo diário fácil de seguir",
-                "Cardápio simples e acessível",
-                "Lista de alimentos permitidos",
-                "Estratégia para acelerar a queima de gordura",
-              ].map((t, i) => (
-                <li key={i} className="flex items-start gap-3">
-                  <div className="w-6 h-6 rounded-full bg-success/20 flex items-center justify-center shrink-0 mt-0.5">
-                    <Check className="w-4 h-4 text-success" />
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+            {[
+              {
+                icon: Zap,
+                color: "accent",
+                title: "Energia Explosiva",
+                desc: "Sinta sua energia, concentração e disposição atingirem um novo nível desde o primeiro dia.",
+              },
+              {
+                icon: Ban,
+                color: "primary",
+                title: "Controle Total dos Desejos",
+                desc: "Aprenda a controlar o desejo por doces e carboidratos vazios de forma natural.",
+              },
+              {
+                icon: TrendingUp,
+                color: "success",
+                title: "Metabolismo Acelerado",
+                desc: "Destrave seu emagrecimento e acelere seu metabolismo para queimar gordura 24h.",
+              },
+              {
+                icon: Utensils,
+                color: "doctor",
+                title: "Sem Passar Fome",
+                desc: "Coma comida de verdade, sem gastos extras e sem necessidade de remédios ou suplementos.",
+              },
+              {
+                icon: Headphones,
+                color: "pink",
+                title: "Suporte Completo",
+                desc: "1 ano de acesso + material completo + suporte para integrar o jejum à sua rotina.",
+              },
+              {
+                icon: ClipboardList,
+                color: "primary",
+                title: "Pré-Diagnóstico Médico",
+                desc: "Avaliação personalizada com dieta específica para seu estado atual de vida.",
+              },
+            ].map((b, i) => {
+              const Icon = b.icon;
+              const ring: Record<string, string> = {
+                accent: "border-accent/30 hover:border-accent",
+                primary: "border-primary/20 hover:border-primary",
+                success: "border-success/30 hover:border-success",
+                doctor: "border-doctor/25 hover:border-doctor",
+                pink: "border-pink/30 hover:border-pink",
+              };
+              const tint: Record<string, string> = {
+                accent: "bg-accent/10 text-accent-foreground",
+                primary: "bg-primary/10 text-primary",
+                success: "bg-success/10 text-success",
+                doctor: "bg-doctor-soft text-doctor",
+                pink: "bg-pink-soft text-pink",
+              };
+              const iconColor: Record<string, string> = {
+                accent: "text-accent",
+                primary: "text-primary",
+                success: "text-success",
+                doctor: "text-doctor",
+                pink: "text-pink",
+              };
+              return (
+                <div
+                  key={i}
+                  className={`bg-card rounded-2xl p-6 sm:p-7 border-2 ${ring[b.color]} shadow-soft hover:shadow-card transition-all hover:-translate-y-1 text-center animate-fade-in`}
+                  style={{ animationDelay: `${i * 60}ms` }}
+                >
+                  <div className={`w-14 h-14 rounded-2xl ${tint[b.color]} flex items-center justify-center mx-auto mb-4`}>
+                    <Icon className={`w-7 h-7 ${iconColor[b.color]}`} strokeWidth={2.2} />
                   </div>
-                  <span className="font-medium text-sm sm:text-base">{t}</span>
-                </li>
-              ))}
-            </ul>
-            <img
-              src={productImg}
-              alt="Material do Desafio Jejum 5 em 7"
-              loading="lazy"
-              width={1024}
-              height={1024}
-              className="w-full rounded-xl"
-            />
+                  <h3 className="font-black text-lg sm:text-xl mb-2">{b.title}</h3>
+                  <p className="text-sm sm:text-[15px] text-muted-foreground leading-relaxed">{b.desc}</p>
+                </div>
+              );
+            })}
+          </div>
+
+          <div className="max-w-md mx-auto mt-10">
+            <CTAButton large>QUERO EMAGRECER 5KG EM 7 DIAS</CTAButton>
+            <p className="text-xs text-center text-muted-foreground mt-3">
+              ✅ Acesso imediato • 🔒 Pagamento seguro • 💸 7 dias de garantia
+            </p>
           </div>
         </div>
       </section>
