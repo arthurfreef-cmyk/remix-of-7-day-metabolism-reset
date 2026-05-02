@@ -41,6 +41,10 @@ All colors MUST be HSL.
 
     --success: 142 70% 45%;
 
+    --doctor: 210 90% 50%;
+    --doctor-deep: 215 85% 35%;
+    --doctor-soft: 210 100% 96%;
+
     --radius: 0.75rem;
 
     --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));

@@ -2,10 +2,12 @@ import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 import {
   Check, X, Zap, Shield, Clock, Star, Flame, Gift, AlertTriangle,
-  TrendingDown, Heart, Users, Award, ChevronRight
+  TrendingDown, Heart, Users, Award, ChevronRight, Stethoscope, BadgeCheck
 } from "lucide-react";
 import heroImg from "@/assets/hero-transformation.jpg";
 import productImg from "@/assets/product-mockup.jpg";
+import renanHero from "@/assets/renan-hero.webp";
+import renanPerfil from "@/assets/renan-perfil.webp";
 
 const CHECKOUT_URL = "https://go.perfectpay.com.br/PPU38CQBC7U";
 
@@ -81,14 +83,20 @@ const Index = () => {
             Descubra o método simples que está destravando o metabolismo de milhares de pessoas comuns — <strong className="text-foreground">sem dietas malucas, sem academia e sem passar fome.</strong>
           </p>
 
-          <div className="rounded-2xl overflow-hidden shadow-card mb-7 max-w-xl mx-auto">
-            <img
-              src={heroImg}
-              alt="Alimentos saudáveis e fita métrica para emagrecimento"
-              width={1024}
-              height={1024}
-              className="w-full h-auto"
-            />
+          <div className="relative max-w-md mx-auto mb-7">
+            <div className="absolute inset-0 bg-gradient-primary rounded-3xl blur-2xl opacity-30" aria-hidden />
+            <div className="relative rounded-3xl overflow-hidden bg-gradient-to-b from-doctor-soft to-background border-4 border-card shadow-card">
+              <img
+                src={renanHero}
+                alt="Dr. Renan Botelho — especialista em emagrecimento feminino"
+                width={720}
+                height={720}
+                className="w-full h-auto"
+              />
+              <div className="absolute top-3 left-3 inline-flex items-center gap-1.5 bg-doctor text-white px-3 py-1 rounded-full text-xs font-black shadow-lg">
+                <Stethoscope className="w-3.5 h-3.5" /> DR. RENAN BOTELHO
+              </div>
+            </div>
           </div>
 
           <div className="max-w-md mx-auto mb-4">
@@ -161,6 +169,69 @@ const Index = () => {
             <br />
             <strong className="text-foreground">Você NÃO vai emagrecer de verdade.</strong>
           </p>
+        </div>
+      </section>
+
+      {/* DOCTOR BIO */}
+      <section className="py-12 sm:py-20 px-4 bg-doctor-soft relative overflow-hidden">
+        <div className="absolute -top-20 -right-20 w-72 h-72 bg-doctor/10 rounded-full blur-3xl" aria-hidden />
+        <div className="absolute -bottom-20 -left-20 w-72 h-72 bg-doctor/10 rounded-full blur-3xl" aria-hidden />
+        <div className="max-w-4xl mx-auto relative">
+          <div className="grid md:grid-cols-2 gap-8 items-center">
+            <div className="order-2 md:order-1">
+              <div className="inline-flex items-center gap-2 bg-doctor text-white px-3 py-1.5 rounded-full text-xs font-black mb-4">
+                <BadgeCheck className="w-4 h-4" /> QUEM CRIOU O MÉTODO
+              </div>
+              <h2 className="text-3xl sm:text-5xl font-black mb-3 leading-tight">
+                Sou <span className="text-doctor">Dr. Renan Botelho</span>
+              </h2>
+              <p className="text-base sm:text-lg text-muted-foreground mb-6">
+                Médico especialista em <strong className="text-foreground">emagrecimento feminino há mais de 6 anos</strong>, transformando a vida de mulheres que lutavam contra a balança há décadas.
+              </p>
+
+              <div className="grid grid-cols-3 gap-2 sm:gap-3 mb-6">
+                {[
+                  { n: "50.000+", l: "Atendimentos realizados" },
+                  { n: "80.000kg", l: "De gordura eliminados" },
+                  { n: "50.000+", l: "Alunas transformadas" },
+                ].map((s, i) => (
+                  <div key={i} className="bg-white rounded-xl p-3 sm:p-4 border-2 border-doctor/15 text-center shadow-soft">
+                    <div className="font-black text-doctor text-base sm:text-2xl leading-tight">{s.n}</div>
+                    <div className="text-[10px] sm:text-xs text-muted-foreground mt-1 leading-tight">{s.l}</div>
+                  </div>
+                ))}
+              </div>
+
+              <div className="bg-white rounded-2xl p-5 border-l-4 border-doctor shadow-soft">
+                <p className="text-sm sm:text-base">
+                  Criador do método exclusivo <strong className="text-doctor">PEF-360</strong> (Programa de Emagrecimento Feminino 360º) que trata a base hormonal e metabólica das mulheres, permitindo emagrecer até <strong>20kg em 45 dias</strong> de forma 100% natural.
+                </p>
+              </div>
+            </div>
+
+            <div className="order-1 md:order-2 relative">
+              <div className="absolute inset-0 bg-doctor/20 rounded-full blur-3xl scale-90" aria-hidden />
+              <div className="relative">
+                <img
+                  src={renanPerfil}
+                  alt="Dr. Renan Botelho — perfil"
+                  loading="lazy"
+                  width={720}
+                  height={760}
+                  className="w-full h-auto max-w-sm mx-auto"
+                />
+                <div className="absolute bottom-2 left-1/2 -translate-x-1/2 bg-white rounded-full px-4 py-2 shadow-card flex items-center gap-2 whitespace-nowrap border border-doctor/20">
+                  <div className="w-8 h-8 rounded-full bg-doctor flex items-center justify-center">
+                    <Stethoscope className="w-4 h-4 text-white" />
+                  </div>
+                  <div className="text-left">
+                    <div className="text-xs font-black leading-tight">Dr. Renan Botelho</div>
+                    <div className="text-[10px] text-muted-foreground leading-tight">Especialista em emagrecimento</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
