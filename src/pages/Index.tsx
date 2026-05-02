@@ -304,6 +304,10 @@ const Index = () => {
           <p className="text-center text-xs text-muted-foreground mt-6">
             * Resultados podem variar de pessoa para pessoa. Depoimentos reais de clientes que seguiram o protocolo completo.
           </p>
+
+          <div className="max-w-md mx-auto mt-8">
+            <CTAButton>QUERO RESULTADOS COMO ESSES</CTAButton>
+          </div>
         </div>
       </section>
 
@@ -415,6 +419,10 @@ const Index = () => {
                 </div>
               </div>
             </div>
+          </div>
+
+          <div className="max-w-md mx-auto mt-10">
+            <CTAButton>COMEÇAR COM O DR. RENAN</CTAButton>
           </div>
         </div>
       </section>
