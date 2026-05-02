@@ -504,41 +504,6 @@ const Index = () => {
         </div>
       </section>
 
-      {/* TESTIMONIALS */}
-      <section className="py-12 sm:py-16 px-4 bg-background">
-        <div className="max-w-3xl mx-auto">
-          <h2 className="text-2xl sm:text-4xl font-black text-center mb-2">Quem testou, aprovou 💜</h2>
-          <p className="text-center text-muted-foreground mb-8">Resultados reais de pessoas comuns</p>
-          <div className="grid md:grid-cols-3 gap-4">
-            {[
-              { n: "Carla M.", t: "Perdi 4kg em 6 dias, sem sofrimento nenhum." },
-              { n: "João P.", t: "Foi a primeira vez que algo realmente funcionou pra mim." },
-              { n: "Renata S.", t: "Minha barriga começou a sumir já no terceiro dia." },
-            ].map((d, i) => (
-              <div key={i} className="bg-card rounded-2xl p-5 shadow-card border border-border">
-                <div className="flex gap-0.5 mb-3">
-                  {[...Array(5)].map((_, j) => (
-                    <Star key={j} className="w-4 h-4 fill-accent text-accent" />
-                  ))}
-                </div>
-                <p className="text-sm sm:text-base italic mb-4">"{d.t}"</p>
-                <div className="flex items-center gap-2">
-                  <div className="w-9 h-9 rounded-full bg-gradient-primary text-primary-foreground flex items-center justify-center font-black text-sm">
-                    {d.n[0]}
-                  </div>
-                  <div>
-                    <div className="font-bold text-sm">{d.n}</div>
-                    <div className="text-xs text-muted-foreground flex items-center gap-1">
-                      <Award className="w-3 h-3" /> Cliente verificada
-                    </div>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* FINAL CTA */}
       <section className="py-12 sm:py-20 px-4 bg-gradient-primary text-primary-foreground">
         <div className="max-w-2xl mx-auto text-center">
