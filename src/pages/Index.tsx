@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import {
   Check, X, Zap, Shield, Clock, Star, Flame, Gift, AlertTriangle,
   TrendingDown, Heart, Users, Award, ChevronRight, Stethoscope, BadgeCheck,
-  Quote, MapPin, ThumbsUp, MessageCircle
+  Quote, MapPin, ThumbsUp, MessageCircle, Instagram
 } from "lucide-react";
 import heroImg from "@/assets/hero-transformation.jpg";
 import productImg from "@/assets/product-mockup.jpg";
