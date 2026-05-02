@@ -779,32 +779,53 @@ const Index = () => {
       </section>
 
       {/* FOOTER */}
-      {/* MINIMAL REASSURANCE */}
-      <section className="py-12 sm:py-16 px-4 bg-background border-t border-border">
-        <div className="max-w-3xl mx-auto">
-          <div className="grid sm:grid-cols-3 gap-6 sm:gap-10 text-center">
-            <div className="flex flex-col items-center">
-              <Shield className="w-8 h-8 text-primary mb-3" strokeWidth={1.5} />
-              <p className="font-bold text-sm sm:text-base">Garantia de 7 dias</p>
-              <p className="text-xs sm:text-sm text-muted-foreground mt-1">100% do dinheiro de volta, sem perguntas.</p>
+      {/* TRUST STRIP */}
+      <section className="py-8 sm:py-10 px-4 bg-background border-t border-border">
+        <div className="max-w-4xl mx-auto">
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
+            {[
+              { icon: Shield, t: "Garantia de 7 dias", s: "100% do dinheiro de volta" },
+              { icon: Zap, t: "Acesso imediato", s: "Login por e-mail na hora" },
+              { icon: BadgeCheck, t: "Compra protegida", s: "Pagamento criptografado SSL" },
+              { icon: Stethoscope, t: "Aprovado pelo Dr. Renan", s: "CRM-MG 71.025" },
+            ].map((b, i) => {
+              const Ic = b.icon;
+              return (
+                <div key={i} className="flex items-start gap-2.5 bg-card rounded-xl p-3 border border-border">
+                  <div className="w-9 h-9 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
+                    <Ic className="w-4.5 h-4.5 text-primary" strokeWidth={2} />
+                  </div>
+                  <div className="min-w-0">
+                    <p className="font-bold text-xs sm:text-sm leading-tight">{b.t}</p>
+                    <p className="text-[11px] text-muted-foreground leading-snug mt-0.5">{b.s}</p>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+
+          {/* Payment methods + processor */}
+          <div className="mt-5 flex flex-col sm:flex-row items-center justify-between gap-3 bg-muted/40 rounded-xl px-4 py-3 border border-border">
+            <div className="flex items-center gap-2 text-[11px] sm:text-xs text-muted-foreground">
+              <Shield className="w-3.5 h-3.5 text-success shrink-0" />
+              <span>Pagamento processado por <strong className="text-foreground">PerfectPay</strong> · Ambiente 100% seguro</span>
             </div>
-            <div className="flex flex-col items-center">
-              <Zap className="w-8 h-8 text-primary mb-3" strokeWidth={1.5} />
-              <p className="font-bold text-sm sm:text-base">Acesso imediato</p>
-              <p className="text-xs sm:text-sm text-muted-foreground mt-1">Login enviado por e-mail logo após a compra.</p>
-            </div>
-            <div className="flex flex-col items-center">
-              <Clock className="w-8 h-8 text-primary mb-3" strokeWidth={1.5} />
-              <p className="font-bold text-sm sm:text-base">1 ano de acesso</p>
-              <p className="text-xs sm:text-sm text-muted-foreground mt-1">Estude no seu ritmo, quando e onde quiser.</p>
+            <div className="flex items-center gap-1.5 text-[10px] font-bold">
+              <span className="bg-card border border-border rounded px-1.5 py-1 text-foreground">VISA</span>
+              <span className="bg-card border border-border rounded px-1.5 py-1 text-foreground">MASTER</span>
+              <span className="bg-card border border-border rounded px-1.5 py-1 text-foreground">ELO</span>
+              <span className="bg-card border border-border rounded px-1.5 py-1 text-foreground">HIPER</span>
+              <span className="bg-card border border-border rounded px-1.5 py-1 text-foreground">PIX</span>
+              <span className="bg-card border border-border rounded px-1.5 py-1 text-foreground">BOLETO</span>
             </div>
           </div>
         </div>
       </section>
 
       <footer className="py-8 px-4 bg-background border-t border-border">
-        <div className="max-w-3xl mx-auto text-center text-xs text-muted-foreground space-y-2">
-          <p className="font-bold text-foreground">Desafio Jejum 5 em 7</p>
+        <div className="max-w-3xl mx-auto text-center text-xs text-muted-foreground space-y-1.5">
+          <p className="font-bold text-foreground">Desafio Jejum 5 em 7 — Dr. Renan Botelho</p>
+          <p>CNPJ 48.231.704/0001-58 · Suporte: contato@desafiojejumrenan.store</p>
           <p>
             Este produto não substitui acompanhamento médico ou nutricional. Resultados podem variar de pessoa para pessoa.
           </p>
