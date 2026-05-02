@@ -133,9 +133,12 @@ const Index = () => {
             <div className="inline-flex items-center gap-2 bg-pink-soft text-pink-deep px-4 py-1.5 rounded-full text-xs sm:text-sm font-black mb-3">
               <Heart className="w-4 h-4 fill-pink text-pink" /> RESULTADOS REAIS DE QUEM JÁ FEZ
             </div>
-            <h2 className="text-2xl sm:text-4xl font-black mb-2">
-              Mais de <span className="text-pink">300.000 mulheres</span> já transformaram o corpo
+            <h2 className="text-2xl sm:text-4xl font-black mb-3 leading-tight text-primary-deep">
+              Em 7 dias você pode se olhar no espelho, ver até <span className="text-pink">5 kg a menos</span> e sentir sua barriga mais leve
             </h2>
+            <div className="inline-block bg-pink text-white px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold mb-4 shadow-soft">
+              sem precisar de remédios ou dietas malucas
+            </div>
             <div className="flex items-center justify-center gap-2 text-sm text-muted-foreground">
               <div className="flex">
                 {[...Array(5)].map((_, j) => (
@@ -164,62 +167,107 @@ const Index = () => {
             </div>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-4">
+          {/* Instagram-style comments grid */}
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {[
               {
-                n: "Carla Mendes", c: "São Paulo, SP", d: "há 3 dias",
-                t: "Gente, eu chorei. Perdi 4kg em 6 dias sem passar fome nenhuma. Já tinha tentado TUDO, até remédio. Esse foi o único que funcionou de verdade.",
-                kg: "-4kg", days: "6 dias",
-                color: "from-pink to-pink-glow",
+                u: "mone.regina", t: "2 sem", c: "from-pink to-pink-glow",
+                parts: [
+                  { type: "hl", text: "Eliminei 7,4 Kg" },
+                  { type: "txt", text: " não tenho palavras para descrever o quanto esse desafio " },
+                  { type: "hl", text: "mudou minha vida" },
+                  { type: "txt", text: "..." },
+                ],
+                likes: 248,
               },
               {
-                n: "Juliana Ribeiro", c: "Belo Horizonte, MG", d: "há 1 semana",
-                t: "Foi a primeira vez que algo realmente funcionou pra mim. A barriga começou a sumir já no terceiro dia, parecia mentira. Recomendo de olhos fechados! 💜",
-                kg: "-3,5kg", days: "7 dias",
-                color: "from-primary to-primary-glow",
+                u: "crisaita19", t: "2 sem", c: "from-primary to-primary-glow",
+                parts: [
+                  { type: "txt", text: "Perdi até hoje " },
+                  { type: "hl", text: "5 quilos" },
+                  { type: "txt", text: ", estou muito feliz, nunca na minha vida perdi tanto peso em tão pouco tempo!!! " },
+                  { type: "hl", text: "Não estava acreditando muito" },
+                  { type: "txt", text: ", mais fiz tudo certinho e estou muito feliz!!! Muito obrigada Dr o Sr é fera!!!! Programa maravilhoso, parabéns 👏👏👏👏👏" },
+                ],
+                likes: 412,
               },
               {
-                n: "Renata Souza", c: "Curitiba, PR", d: "há 2 semanas",
-                t: "Minha barriga começou a sumir já no terceiro dia. O cardápio é simples, sem complicação. Voltei a usar roupas que estavam guardadas há 2 anos!",
-                kg: "-5kg", days: "7 dias",
-                color: "from-accent to-accent-glow",
+                u: "mattospitta", t: "2 sem", c: "from-accent to-accent-glow",
+                parts: [
+                  { type: "txt", text: "Foram " },
+                  { type: "hl", text: "4kg a menos" },
+                  { type: "txt", text: "!! Mto mais disposição, sono melhorou demais, " },
+                  { type: "hl", text: "nem to acreditando que consegui" },
+                  { type: "txt", text: " resultado!!!!" },
+                ],
+                likes: 187,
+              },
+              {
+                u: "carin.aguiar", t: "1 sem", c: "from-pink-deep to-pink",
+                parts: [
+                  { type: "txt", text: "Estou me sentindo mto bem, dormindo bem e feliz pq " },
+                  { type: "hl", text: "eliminei 4.500 sem passar fome" },
+                  { type: "txt", text: ", roupas mais folgadas e confiante no tratamento." },
+                ],
+                likes: 326,
+              },
+              {
+                u: "sandrarsbitencourt", t: "1 sem", c: "from-primary-deep to-primary",
+                parts: [
+                  { type: "txt", text: "Achei sensacional esta semana, " },
+                  { type: "hl", text: "eliminei 5 quilos" },
+                  { type: "txt", text: ", me senti mais leve, " },
+                  { type: "hl", text: "não passei fome" },
+                  { type: "txt", text: ", amei." },
+                ],
+                likes: 521,
+              },
+              {
+                u: "silvanamariely", t: "1 sem", c: "from-pink to-accent",
+                parts: [
+                  { type: "txt", text: "#Eu@magra2026 consegui fazer o desafio, " },
+                  { type: "hl", text: "não senti fome e eliminei 4 kg" },
+                  { type: "txt", text: " e nem acabou ainda. Amei 💜" },
+                ],
+                likes: 298,
               },
             ].map((d, i) => (
-              <div key={i} className="bg-card rounded-2xl p-5 shadow-card border border-border relative animate-fade-in hover:scale-[1.02] transition-transform">
-                <Quote className="absolute top-4 right-4 w-8 h-8 text-pink/15" />
-                <div className="flex gap-0.5 mb-3">
-                  {[...Array(5)].map((_, j) => (
-                    <Star key={j} className="w-4 h-4 fill-accent text-accent" />
-                  ))}
-                </div>
-                <div className="flex gap-2 mb-3">
-                  <span className="inline-flex items-center gap-1 bg-success/15 text-success px-2 py-0.5 rounded-full text-xs font-black">
-                    <TrendingDown className="w-3 h-3" /> {d.kg}
-                  </span>
-                  <span className="inline-flex items-center gap-1 bg-pink-soft text-pink-deep px-2 py-0.5 rounded-full text-xs font-black">
-                    <Clock className="w-3 h-3" /> {d.days}
-                  </span>
-                </div>
-                <p className="text-sm sm:text-[15px] mb-4 leading-relaxed">"{d.t}"</p>
-                <div className="flex items-center gap-3 pt-3 border-t border-border">
-                  <div className={`w-10 h-10 rounded-full bg-gradient-to-br ${d.color} text-white flex items-center justify-center font-black text-sm shrink-0`}>
-                    {d.n[0]}
+              <div
+                key={i}
+                className="bg-card rounded-2xl p-4 shadow-soft border border-border animate-fade-in hover:shadow-card transition-shadow"
+                style={{ animationDelay: `${i * 80}ms` }}
+              >
+                <div className="flex items-center gap-2.5 mb-2.5">
+                  <div className={`w-9 h-9 rounded-full bg-gradient-to-br ${d.c} p-[2px] shrink-0`}>
+                    <div className="w-full h-full rounded-full bg-card flex items-center justify-center font-black text-sm text-foreground">
+                      {d.u[0].toUpperCase()}
+                    </div>
                   </div>
                   <div className="min-w-0 flex-1">
                     <div className="flex items-center gap-1">
-                      <span className="font-bold text-sm truncate">{d.n}</span>
-                      <BadgeCheck className="w-4 h-4 text-doctor shrink-0" />
-                    </div>
-                    <div className="text-[11px] text-muted-foreground flex items-center gap-1">
-                      <MapPin className="w-3 h-3" /> {d.c} · {d.d}
+                      <span className="font-bold text-sm truncate">{d.u}</span>
+                      <BadgeCheck className="w-3.5 h-3.5 text-doctor shrink-0" />
+                      <span className="text-xs text-muted-foreground">· {d.t}</span>
                     </div>
                   </div>
+                  <Heart className="w-5 h-5 text-muted-foreground/40 hover:text-pink hover:fill-pink transition-colors cursor-pointer" />
                 </div>
-                <div className="flex items-center gap-3 mt-3 text-xs text-muted-foreground">
-                  <span className="inline-flex items-center gap-1"><ThumbsUp className="w-3 h-3" /> {120 + i * 47}</span>
-                  <span className="inline-flex items-center gap-1"><MessageCircle className="w-3 h-3" /> {18 + i * 6}</span>
+                <p className="text-sm leading-relaxed">
+                  {d.parts.map((p, j) =>
+                    p.type === "hl" ? (
+                      <mark key={j} className="bg-pink/30 text-foreground font-semibold px-0.5 rounded-sm">
+                        {p.text}
+                      </mark>
+                    ) : (
+                      <span key={j}>{p.text}</span>
+                    )
+                  )}
+                </p>
+                <div className="flex items-center gap-4 mt-3 pt-2.5 border-t border-border text-xs text-muted-foreground">
+                  <span className="inline-flex items-center gap-1"><Heart className="w-3.5 h-3.5 fill-pink text-pink" /> {d.likes}</span>
+                  <span className="inline-flex items-center gap-1"><MessageCircle className="w-3.5 h-3.5" /> Responder</span>
                   <span className="ml-auto inline-flex items-center gap-1 text-success font-semibold">
-                    <Check className="w-3 h-3" /> Compra verificada
+                    <Check className="w-3 h-3" /> Verificado
                   </span>
                 </div>
               </div>
