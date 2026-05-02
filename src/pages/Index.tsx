@@ -488,29 +488,64 @@ const Index = () => {
 
       {/* OFFER */}
       <section className="py-12 sm:py-16 px-4 bg-gradient-soft">
-        <div className="max-w-md mx-auto">
-          <div className="bg-card rounded-3xl p-6 sm:p-8 shadow-card border-4 border-primary text-center">
-            <div className="inline-block bg-destructive text-destructive-foreground px-3 py-1 rounded-full text-xs font-black mb-4">
-              OFERTA POR TEMPO LIMITADO
-            </div>
-            <p className="text-muted-foreground line-through text-lg mb-1">De R$197,00</p>
-            <p className="text-sm text-muted-foreground mb-2">Por apenas:</p>
-            <div className="flex items-baseline justify-center gap-2 mb-1">
-              <span className="text-2xl font-bold text-primary">R$</span>
-              <span className="text-6xl sm:text-7xl font-black text-primary leading-none">47</span>
-            </div>
-            <p className="text-sm text-muted-foreground mb-2">Pagamento único • Acesso imediato</p>
-            <p className="text-xs font-bold text-primary mb-6">
-              ⚡ Menos de R$ 0,25 por dia em 2026
-            </p>
-
-            <div className="mb-5">
-              <p className="text-xs font-bold text-muted-foreground mb-2">⏰ A oferta termina em:</p>
-              <Countdown />
+        <div className="max-w-lg mx-auto">
+          <div className="bg-card rounded-3xl shadow-card border-2 border-primary/20 overflow-hidden">
+            {/* Top red banner */}
+            <div className="bg-destructive text-destructive-foreground py-3 px-4 text-center">
+              <span className="font-black text-sm sm:text-base tracking-wide uppercase">
+                🔥 Oferta Especial — Lote 0
+              </span>
             </div>
 
-            <CTAButton large>QUERO EMAGRECER 5KG EM 7 DIAS</CTAButton>
-            <p className="text-xs text-muted-foreground mt-3">🔒 Compra 100% segura</p>
+            <div className="p-6 sm:p-8 text-center">
+              <h2 className="text-2xl sm:text-3xl font-black mb-5 text-primary-deep tracking-tight">
+                O QUE VOCÊ VAI RECEBER:
+              </h2>
+
+              <ul className="space-y-3 mb-6 text-left">
+                {[
+                  "Curso completo Desafio Jejum 5 em 7 (1 ano de acesso)",
+                  "Dieta personalizada baseada no seu perfil",
+                  "Pré-diagnóstico médico individualizado",
+                  "E-book: O Plano Perfeito do Emagrecimento Definitivo",
+                  "Áudios transformadores do Dr. Renan",
+                  "Suporte completo durante o desafio",
+                  "Protocolo para eliminar até 5kg em 7 dias",
+                ].map((t, i) => (
+                  <li key={i} className="flex items-start gap-3">
+                    <div className="w-5 h-5 rounded-full border-2 border-success flex items-center justify-center shrink-0 mt-0.5">
+                      <Check className="w-3 h-3 text-success" strokeWidth={3} />
+                    </div>
+                    <span className="text-sm sm:text-[15px] text-foreground/90">{t}</span>
+                  </li>
+                ))}
+              </ul>
+
+              {/* Price anchoring */}
+              <div className="border-t border-border pt-5 mb-5">
+                <p className="text-base text-muted-foreground mb-2">
+                  De <span className="line-through">R$ 137,00</span> por
+                </p>
+                <div className="flex items-baseline justify-center gap-2 mb-1">
+                  <span className="text-2xl sm:text-3xl font-bold text-primary">12x de</span>
+                  <span className="text-4xl sm:text-5xl font-black text-success leading-none">R$4,92</span>
+                </div>
+                <p className="text-base sm:text-lg text-muted-foreground mt-2">
+                  ou <strong className="text-foreground">R$ 47,90 à vista</strong>
+                </p>
+                <p className="text-xs font-bold text-primary mt-2">
+                  ⚡ Menos de R$ 0,25 por dia em 2026
+                </p>
+              </div>
+
+              <div className="mb-5">
+                <p className="text-xs font-bold text-muted-foreground mb-2">⏰ A oferta termina em:</p>
+                <Countdown />
+              </div>
+
+              <CTAButton large>QUERO EMAGRECER 5KG EM 7 DIAS</CTAButton>
+              <p className="text-xs text-muted-foreground mt-3">🔒 Compra 100% segura • Acesso imediato</p>
+            </div>
           </div>
         </div>
       </section>
