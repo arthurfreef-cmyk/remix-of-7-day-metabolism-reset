@@ -10,6 +10,9 @@ import heroImg from "@/assets/hero-transformation.jpg";
 import productImg from "@/assets/product-mockup.jpg";
 import renanHero from "@/assets/renan-hero.webp";
 import renanPerfil from "@/assets/renan-perfil.webp";
+import beforeAfter1 from "@/assets/before-after-1.jpg";
+import beforeAfter2 from "@/assets/before-after-2.jpg";
+import beforeAfter3 from "@/assets/before-after-3.jpg";
 import ExitPopup from "@/components/ExitPopup";
 
 const CHECKOUT_URL = "https://go.perfectpay.com.br/PPU38CQBC7U";
