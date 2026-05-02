@@ -630,13 +630,13 @@ const Index = () => {
                 </p>
                 <div className="flex items-baseline justify-center gap-2 mb-1">
                   <span className="text-2xl sm:text-3xl font-bold text-primary">12x de</span>
-                  <span className="text-4xl sm:text-5xl font-black text-success leading-none">R$6,87</span>
+                  <span className="text-4xl sm:text-5xl font-black text-success leading-none">R$5,93</span>
                 </div>
                 <p className="text-base sm:text-lg text-muted-foreground mt-2">
-                  ou <strong className="text-foreground">R$ 67,00 à vista</strong>
+                  ou <strong className="text-foreground">R$ 57,90 à vista</strong>
                 </p>
                 <p className="text-xs font-bold text-primary mt-2">
-                  ⚡ Menos de R$ 0,19 por dia em 2026
+                  ⚡ Menos de R$ 0,16 por dia em 2026
                 </p>
               </div>
 
@@ -712,7 +712,7 @@ const Index = () => {
           </div>
           <CTAButton large>SIM, QUERO MINHA TRANSFORMAÇÃO</CTAButton>
           <p className="text-xs sm:text-sm opacity-90 mt-4">
-            R$67 à vista • 7 dias de garantia • Acesso vitalício
+            R$57,90 à vista • 7 dias de garantia • Acesso vitalício
           </p>
         </div>
       </section>
