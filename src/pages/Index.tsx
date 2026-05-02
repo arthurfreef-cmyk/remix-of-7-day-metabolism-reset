@@ -309,7 +309,7 @@ const Index = () => {
           </p>
 
           <div className="max-w-md mx-auto mt-8">
-            <CTAButton>QUERO RESULTADOS COMO ESSES</CTAButton>
+            <CTAButton>QUERO ELIMINAR 5KG EM 7 DIAS</CTAButton>
           </div>
         </div>
       </section>
@@ -425,7 +425,7 @@ const Index = () => {
           </div>
 
           <div className="max-w-md mx-auto mt-10">
-            <CTAButton>COMEÇAR COM O DR. RENAN</CTAButton>
+            <CTAButton>COMEÇAR AGORA COM O DR. RENAN</CTAButton>
           </div>
         </div>
       </section>
@@ -550,7 +550,7 @@ const Index = () => {
           </div>
 
           <div className="max-w-md mx-auto mt-10">
-            <CTAButton large>QUERO EMAGRECER 5KG EM 7 DIAS</CTAButton>
+            <CTAButton large>GARANTIR MINHA VAGA AGORA</CTAButton>
             <p className="text-xs text-center text-muted-foreground mt-3">
               ✅ Acesso imediato • 🔒 Pagamento seguro • 💸 7 dias de garantia
             </p>
@@ -639,7 +639,7 @@ const Index = () => {
                 <Countdown />
               </div>
 
-              <CTAButton large>QUERO EMAGRECER 5KG EM 7 DIAS</CTAButton>
+              <CTAButton large>QUERO ENTRAR NO DESAFIO</CTAButton>
               <p className="text-xs text-muted-foreground mt-3">🔒 Compra 100% segura • Acesso imediato</p>
             </div>
           </div>
@@ -704,7 +704,7 @@ const Index = () => {
               <p className="text-sm mt-1">Que pode mudar seu corpo em 7 dias.</p>
             </div>
           </div>
-          <CTAButton large>SIM, EU QUERO COMEÇAR AGORA</CTAButton>
+          <CTAButton large>SIM, QUERO MINHA TRANSFORMAÇÃO</CTAButton>
           <p className="text-xs sm:text-sm opacity-90 mt-4">
             R$47 à vista • 7 dias de garantia • Acesso vitalício
           </p>
