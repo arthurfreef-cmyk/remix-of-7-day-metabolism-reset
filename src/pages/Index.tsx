@@ -626,17 +626,17 @@ const Index = () => {
               {/* Price anchoring */}
               <div className="border-t border-border pt-5 mb-5">
                 <p className="text-base text-muted-foreground mb-2">
-                  De <span className="line-through">R$ 137,00</span> por
+                  De <span className="line-through">R$ 197,00</span> por
                 </p>
                 <div className="flex items-baseline justify-center gap-2 mb-1">
                   <span className="text-2xl sm:text-3xl font-bold text-primary">12x de</span>
-                  <span className="text-4xl sm:text-5xl font-black text-success leading-none">R$4,92</span>
+                  <span className="text-4xl sm:text-5xl font-black text-success leading-none">R$6,87</span>
                 </div>
                 <p className="text-base sm:text-lg text-muted-foreground mt-2">
-                  ou <strong className="text-foreground">R$ 47,90 à vista</strong>
+                  ou <strong className="text-foreground">R$ 67,00 à vista</strong>
                 </p>
                 <p className="text-xs font-bold text-primary mt-2">
-                  ⚡ Menos de R$ 0,25 por dia em 2026
+                  ⚡ Menos de R$ 0,19 por dia em 2026
                 </p>
               </div>
 
@@ -712,7 +712,7 @@ const Index = () => {
           </div>
           <CTAButton large>SIM, QUERO MINHA TRANSFORMAÇÃO</CTAButton>
           <p className="text-xs sm:text-sm opacity-90 mt-4">
-            R$47 à vista • 7 dias de garantia • Acesso vitalício
+            R$67 à vista • 7 dias de garantia • Acesso vitalício
           </p>
         </div>
       </section>
