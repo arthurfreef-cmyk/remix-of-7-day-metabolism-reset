@@ -19,6 +19,7 @@ import avatar6 from "@/assets/avatar-6.jpg";
 import ExitPopup from "@/components/ExitPopup";
 import StickyCTA from "@/components/StickyCTA";
 import { useABTest, trackABConversion } from "@/hooks/useABTest";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
 const HERO_AB_TEST_ID = "hero_card_v1";
 
@@ -787,6 +788,49 @@ const Index = () => {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="py-10 sm:py-14 px-4 bg-background">
+        <div className="max-w-2xl mx-auto">
+          <h2 className="text-2xl sm:text-3xl font-black text-center mb-6 tracking-tight">
+            Perguntas <span className="text-pink">frequentes</span>
+          </h2>
+          <Accordion type="single" collapsible className="w-full">
+            <AccordionItem value="q1">
+              <AccordionTrigger className="text-left text-sm sm:text-base font-bold">
+                Preciso ir pra academia ou fazer exercícios?
+              </AccordionTrigger>
+              <AccordionContent className="text-sm text-muted-foreground">
+                Não. O Desafio Jejum 5 em 7 foi criado pra mulheres de rotina corrida — sem academia, sem treinos. O foco é ativar o metabolismo pela alimentação e pelo jejum guiado, em casa.
+              </AccordionContent>
+            </AccordionItem>
+            <AccordionItem value="q2">
+              <AccordionTrigger className="text-left text-sm sm:text-base font-bold">
+                Vou passar fome ou sentir fraqueza?
+              </AccordionTrigger>
+              <AccordionContent className="text-sm text-muted-foreground">
+                Não. O cardápio é montado pra te saciar nas janelas de alimentação e o jejum é progressivo. A maioria das alunas relata mais energia e menos compulsão já nos primeiros dias.
+              </AccordionContent>
+            </AccordionItem>
+            <AccordionItem value="q3">
+              <AccordionTrigger className="text-left text-sm sm:text-base font-bold">
+                Funciona mesmo pra quem já tentou de tudo?
+              </AccordionTrigger>
+              <AccordionContent className="text-sm text-muted-foreground">
+                Sim — o protocolo foi pensado justamente pra esse perfil. Ele destrava o metabolismo travado por dietas restritivas anteriores. E se em 7 dias não funcionar pra você, devolvemos 100% do valor.
+              </AccordionContent>
+            </AccordionItem>
+            <AccordionItem value="q4">
+              <AccordionTrigger className="text-left text-sm sm:text-base font-bold">
+                Como recebo o acesso?
+              </AccordionTrigger>
+              <AccordionContent className="text-sm text-muted-foreground">
+                Logo após a confirmação do pagamento, você recebe o login por e-mail e acessa tudo pelo celular — vitalício, sem mensalidade.
+              </AccordionContent>
+            </AccordionItem>
+          </Accordion>
         </div>
       </section>
 
