@@ -9,6 +9,7 @@ import {
 import heroImg from "@/assets/hero-transformation.jpg";
 import productImg from "@/assets/product-mockup.jpg";
 import renanHero from "@/assets/renan-hero.webp";
+import vslPoster from "@/assets/vsl-poster.jpg";
 import renanPerfil from "@/assets/renan-perfil.webp";
 import avatar1 from "@/assets/avatar-1.jpg";
 import avatar2 from "@/assets/avatar-2.jpg";
@@ -126,7 +127,7 @@ const Index = () => {
                 controls
                 playsInline
                 preload="metadata"
-                poster={renanHero}
+                poster={vslPoster}
                 className="w-full h-full object-cover"
               />
             </div>
