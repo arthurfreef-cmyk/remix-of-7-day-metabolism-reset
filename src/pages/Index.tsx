@@ -86,11 +86,11 @@ const Index = () => {
         <div className="max-w-5xl mx-auto flex items-center justify-center gap-2 sm:gap-3 flex-wrap text-center">
           <Flame className="w-4 h-4 text-accent shrink-0" />
           <span className="text-[11px] sm:text-sm font-semibold">Hoje por apenas</span>
-          <span className="text-xs sm:text-sm line-through opacity-70">R$137</span>
+          <span className="text-xs sm:text-sm line-through opacity-70">R$197</span>
           <span className="bg-accent text-accent-foreground font-black rounded-md px-2 py-0.5 text-sm sm:text-base shadow-sm">
-            R$ 37,90
+            R$ 67,00
           </span>
-          <span className="hidden sm:inline text-xs opacity-90">ou 12x R$ 3,16</span>
+          <span className="hidden sm:inline text-xs opacity-90">ou 12x R$ 5,58</span>
         </div>
       </div>
 
@@ -170,9 +170,9 @@ const Index = () => {
                     ))}
                   </ul>
                   <div className="flex items-baseline justify-center gap-2 border-t border-border pt-3 mb-3">
-                    <span className="text-xs text-muted-foreground line-through">R$ 137</span>
+                    <span className="text-xs text-muted-foreground line-through">R$ 197</span>
                     <span className="text-xs text-muted-foreground">por</span>
-                    <span className="text-xl sm:text-2xl font-black text-foreground leading-none">R$ 37,90</span>
+                    <span className="text-xl sm:text-2xl font-black text-foreground leading-none">R$ 67,00</span>
                     <span className="text-xs text-muted-foreground">à vista</span>
                   </div>
                   <CTAButton large onClick={() => trackABConversion(HERO_AB_TEST_ID, "hero_cta")}>
@@ -243,19 +243,19 @@ const Index = () => {
             ))}
           </div>
 
-          {/* Mini value section — por que vale R$37,90 */}
+          {/* Mini value section — por que vale R$67,00 */}
           <div className="mt-6 max-w-2xl mx-auto bg-card rounded-2xl border-2 border-pink/20 shadow-soft p-4 sm:p-5 animate-fade-in">
             <div className="flex items-center justify-between gap-3 mb-3">
               <div>
                 <p className="text-[10px] sm:text-xs font-black text-pink uppercase tracking-wider">Simples assim</p>
                 <p className="text-sm sm:text-base font-black leading-tight">
-                  Você recebe tudo por <span className="text-success">R$ 37,90</span>
-                  <span className="text-muted-foreground line-through font-semibold ml-1.5 text-xs">R$137</span>
+                  Você recebe tudo por <span className="text-success">R$ 67,00</span>
+                  <span className="text-muted-foreground line-through font-semibold ml-1.5 text-xs">R$197</span>
                 </p>
               </div>
               <div className="text-right shrink-0">
                 <p className="text-[10px] text-muted-foreground">menos de</p>
-                <p className="text-sm sm:text-base font-black text-pink leading-none">R$0,10/dia</p>
+                <p className="text-sm sm:text-base font-black text-pink leading-none">R$0,18/dia</p>
               </div>
             </div>
             <ul className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-xs sm:text-sm">
@@ -751,17 +751,17 @@ const Index = () => {
               {/* Price anchoring */}
               <div className="border-t border-border pt-5 mb-5">
                 <p className="text-base text-muted-foreground mb-2">
-                  De <span className="line-through">R$ 137,00</span> por
+                  De <span className="line-through">R$ 197,00</span> por
                 </p>
                 <div className="flex items-baseline justify-center gap-2 mb-1">
                   <span className="text-2xl sm:text-3xl font-bold text-primary">12x de</span>
-                  <span className="text-4xl sm:text-5xl font-black text-success leading-none">R$3,16</span>
+                  <span className="text-4xl sm:text-5xl font-black text-success leading-none">R$5,58</span>
                 </div>
                 <p className="text-base sm:text-lg text-muted-foreground mt-2">
-                  ou <strong className="text-foreground">R$ 37,90 à vista</strong>
+                  ou <strong className="text-foreground">R$ 67,00 à vista</strong>
                 </p>
                 <p className="text-xs font-bold text-primary mt-2">
-                  ⚡ Menos de R$ 0,10 por dia para mudar seu corpo
+                  ⚡ Menos de R$ 0,18 por dia para mudar seu corpo
                 </p>
               </div>
 
@@ -880,7 +880,7 @@ const Index = () => {
           </div>
           <CTAButton large>SIM, QUERO MINHA TRANSFORMAÇÃO</CTAButton>
           <p className="text-xs sm:text-sm opacity-90 mt-4">
-            R$37,90 à vista • 7 dias de garantia • Acesso vitalício
+            R$67,00 à vista • 7 dias de garantia • Acesso vitalício
           </p>
         </div>
       </section>
