@@ -147,7 +147,7 @@ const Index = () => {
                     </span>
                     {heroVariant === "A" ? (
                       <span className="bg-success/15 text-success text-[10px] sm:text-xs font-black px-2 py-1 rounded-full">
-                        -94% OFF
+                        -77% OFF
                       </span>
                     ) : (
                       <span className="bg-pink-soft text-pink-deep text-[10px] sm:text-xs font-black px-2 py-1 rounded-full">
@@ -155,29 +155,18 @@ const Index = () => {
                       </span>
                     )}
                   </div>
-                  {/* Ancoragem em camadas */}
-                  <div className="bg-muted/60 rounded-xl p-2.5 mb-3 space-y-1 text-[11px] sm:text-xs">
-                    <div className="flex items-center justify-between text-muted-foreground">
-                      <span>Consulta com nutrólogo</span>
-                      <span className="line-through">R$ 450</span>
-                    </div>
-                    <div className="flex items-center justify-between text-muted-foreground">
-                      <span>Cardápio personalizado</span>
-                      <span className="line-through">R$ 197</span>
-                    </div>
-                    <div className="flex items-center justify-between font-bold text-foreground border-t border-border pt-1 mt-1">
-                      <span>Valor real:</span>
-                      <span className="line-through decoration-2 decoration-destructive">R$ 647</span>
-                    </div>
+                  <div className="flex items-baseline gap-2 mb-1">
+                    <span className="text-xs text-muted-foreground">De</span>
+                    <span className="text-sm text-muted-foreground line-through">R$ 167</span>
+                    <span className="text-xs text-muted-foreground">por apenas</span>
                   </div>
-                  <p className="text-xs text-muted-foreground mb-1">Hoje você leva tudo por apenas:</p>
                   <div className="flex items-baseline gap-2 mb-2">
                     <span className="text-base font-bold text-primary">12x</span>
                     <span className="text-4xl sm:text-5xl font-black text-success leading-none">R$ 3,16</span>
                   </div>
                   {heroVariant === "A" ? (
                     <p className="text-xs sm:text-sm text-muted-foreground mb-3">
-                      ou <strong className="text-foreground">R$ 37,90 à vista</strong> — você economiza <strong className="text-success">R$ 609</strong>
+                      ou <strong className="text-foreground">R$ 37,90 à vista</strong> — economia de <strong className="text-success">R$ 129,10</strong>
                     </p>
                   ) : (
                     <p className="text-xs sm:text-sm text-muted-foreground mb-3">
