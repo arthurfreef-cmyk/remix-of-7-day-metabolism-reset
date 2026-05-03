@@ -108,13 +108,13 @@ const ExitPopup = () => {
               </p>
               <div className="flex items-baseline justify-center sm:justify-start gap-1.5">
                 <span className="text-base sm:text-lg font-bold text-primary">12x</span>
-                <span className="text-3xl sm:text-4xl font-black text-success leading-none">R$5,93</span>
+                <span className="text-3xl sm:text-4xl font-black text-success leading-none">R$3,16</span>
               </div>
               <p className="text-xs text-muted-foreground mt-1">
-                ou <strong className="text-foreground">R$ 57,90 à vista</strong>
+                ou <strong className="text-foreground">R$ 37,90 à vista</strong>
               </p>
               <p className="text-[11px] font-bold text-primary mt-1.5">
-                ⚡ Menos de R$ 0,16 por dia em 2026
+                ⚡ Menos de R$ 0,10 por dia em 2026
               </p>
             </div>
 
