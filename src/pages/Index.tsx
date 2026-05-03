@@ -165,13 +165,9 @@ const Index = () => {
                       <span>Cardápio personalizado</span>
                       <span className="line-through">R$ 197</span>
                     </div>
-                    <div className="flex items-center justify-between text-muted-foreground">
-                      <span>Bônus + suporte vitalício</span>
-                      <span className="line-through">R$ 297</span>
-                    </div>
                     <div className="flex items-center justify-between font-bold text-foreground border-t border-border pt-1 mt-1">
                       <span>Valor real:</span>
-                      <span className="line-through decoration-2 decoration-destructive">R$ 944</span>
+                      <span className="line-through decoration-2 decoration-destructive">R$ 647</span>
                     </div>
                   </div>
                   <p className="text-xs text-muted-foreground mb-1">Hoje você leva tudo por apenas:</p>
@@ -181,7 +177,7 @@ const Index = () => {
                   </div>
                   {heroVariant === "A" ? (
                     <p className="text-xs sm:text-sm text-muted-foreground mb-3">
-                      ou <strong className="text-foreground">R$ 37,90 à vista</strong> — você economiza <strong className="text-success">R$ 906</strong>
+                      ou <strong className="text-foreground">R$ 37,90 à vista</strong> — você economiza <strong className="text-success">R$ 609</strong>
                     </p>
                   ) : (
                     <p className="text-xs sm:text-sm text-muted-foreground mb-3">
