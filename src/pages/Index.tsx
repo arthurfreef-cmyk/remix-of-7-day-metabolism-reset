@@ -484,14 +484,14 @@ const Index = () => {
                 Sou <span className="text-doctor">Dr. Renan Botelho</span>
               </h2>
               <p className="text-base sm:text-lg text-muted-foreground mb-6">
-                Médico especialista em <strong className="text-foreground">emagrecimento feminino há mais de 6 anos</strong>, transformando a vida de mulheres que lutavam contra a balança há décadas.
+                Médico especialista em <strong className="text-foreground">emagrecimento feminino há mais de 6 anos</strong>, com mais de <strong className="text-foreground">300 mil mulheres</strong> atendidas e transformadas — muitas delas após anos lutando contra a balança sem resultado.
               </p>
 
               <div className="grid grid-cols-3 gap-2 sm:gap-3 mb-6">
                 {[
-                  { n: "50.000+", l: "Atendimentos realizados" },
+                  { n: "300mil+", l: "Mulheres atendidas" },
                   { n: "80.000kg", l: "De gordura eliminados" },
-                  { n: "50.000+", l: "Alunas transformadas" },
+                  { n: "6+ anos", l: "De experiência clínica" },
                 ].map((s, i) => (
                   <div key={i} className="bg-white rounded-xl p-3 sm:p-4 border-2 border-doctor/15 text-center shadow-soft">
                     <div className="font-black text-doctor text-base sm:text-2xl leading-tight">{s.n}</div>
