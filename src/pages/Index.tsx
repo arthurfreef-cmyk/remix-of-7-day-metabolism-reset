@@ -119,28 +119,6 @@ const Index = () => {
             </div>
           </div>
 
-          {/* VSL — vídeo de apresentação */}
-          <div className="mb-4 max-w-[260px] sm:max-w-[300px] mx-auto animate-fade-in">
-            <div className="relative rounded-2xl overflow-hidden shadow-card border-2 border-pink/30 bg-black">
-              <video
-                src="/vsl.mp4"
-                controls
-                playsInline
-                preload="metadata"
-                poster={vslPoster}
-                className="w-full h-auto block"
-              />
-            </div>
-            <div className="mt-2.5">
-              <CTAButton onClick={() => trackABConversion(HERO_AB_TEST_ID, "vsl_cta")}>
-                QUERO ELIMINAR 5KG EM 7 DIAS
-              </CTAButton>
-              <p className="text-[10px] sm:text-[11px] text-center text-muted-foreground mt-1.5">
-                ✅ Acesso imediato • 🔒 Pagamento seguro • 💸 Garantia 7 dias
-              </p>
-            </div>
-          </div>
-
           {/* Hero card — gradient pink → purple with doctor */}
           <div className="relative rounded-3xl overflow-hidden shadow-card bg-gradient-to-br from-pink via-pink-deep to-primary animate-fade-in">
             <div className="absolute -top-20 -left-20 w-72 h-72 bg-pink-glow/30 rounded-full blur-3xl" aria-hidden />
@@ -225,6 +203,28 @@ const Index = () => {
                   <Stethoscope className="w-3.5 h-3.5" /> DR. RENAN BOTELHO
                 </div>
               </div>
+            </div>
+          </div>
+
+          {/* VSL — vídeo de apresentação */}
+          <div className="mt-6 mb-2 max-w-[260px] sm:max-w-[300px] mx-auto animate-fade-in">
+            <div className="relative rounded-2xl overflow-hidden shadow-card border-2 border-pink/30 bg-black">
+              <video
+                src="/vsl.mp4"
+                controls
+                playsInline
+                preload="metadata"
+                poster={vslPoster}
+                className="w-full h-auto block"
+              />
+            </div>
+            <div className="mt-2.5">
+              <CTAButton onClick={() => trackABConversion(HERO_AB_TEST_ID, "vsl_cta")}>
+                QUERO ELIMINAR 5KG EM 7 DIAS
+              </CTAButton>
+              <p className="text-[10px] sm:text-[11px] text-center text-muted-foreground mt-1.5">
+                ✅ Acesso imediato • 🔒 Pagamento seguro • 💸 Garantia 7 dias
+              </p>
             </div>
           </div>
 
