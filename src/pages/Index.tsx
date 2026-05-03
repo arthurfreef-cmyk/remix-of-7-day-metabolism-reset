@@ -135,15 +135,25 @@ const Index = () => {
                   Emagrecer rápido não é sobre sacrifício… é sobre <strong className="text-white">ativar o poder natural do seu metabolismo</strong> sem sentir fome ou fazer exercícios.
                 </p>
 
-                {/* Oferta irrecusável */}
-                <div className="bg-white/95 text-foreground rounded-2xl p-4 sm:p-5 mb-4 shadow-card border-2 border-accent animate-scale-in">
+                {/* Oferta irrecusável — A/B test */}
+                <div
+                  data-ab-test={HERO_AB_TEST_ID}
+                  data-ab-variant={heroVariant}
+                  className="bg-white/95 text-foreground rounded-2xl p-4 sm:p-5 mb-4 shadow-card border-2 border-accent animate-scale-in"
+                >
                   <div className="flex items-center justify-between gap-2 mb-3">
                     <span className="inline-flex items-center gap-1 bg-destructive text-destructive-foreground text-[10px] sm:text-xs font-black px-2 py-1 rounded-full uppercase tracking-wide">
                       <Flame className="w-3 h-3" /> Lote 0 · 92% vendido
                     </span>
-                    <span className="bg-success/15 text-success text-[10px] sm:text-xs font-black px-2 py-1 rounded-full">
-                      -65% OFF
-                    </span>
+                    {heroVariant === "A" ? (
+                      <span className="bg-success/15 text-success text-[10px] sm:text-xs font-black px-2 py-1 rounded-full">
+                        -65% OFF
+                      </span>
+                    ) : (
+                      <span className="bg-pink-soft text-pink-deep text-[10px] sm:text-xs font-black px-2 py-1 rounded-full">
+                        🍔 Menos que um delivery
+                      </span>
+                    )}
                   </div>
                   <div className="flex items-baseline gap-2 mb-1">
                     <span className="text-sm text-muted-foreground line-through">R$ 167</span>
@@ -153,9 +163,15 @@ const Index = () => {
                     <span className="text-base font-bold text-primary">12x</span>
                     <span className="text-4xl sm:text-5xl font-black text-success leading-none">R$ 5,93</span>
                   </div>
-                  <p className="text-xs sm:text-sm text-muted-foreground mb-3">
-                    ou <strong className="text-foreground">R$ 57,90 à vista</strong> — menos que um delivery 🍔
-                  </p>
+                  {heroVariant === "A" ? (
+                    <p className="text-xs sm:text-sm text-muted-foreground mb-3">
+                      ou <strong className="text-foreground">R$ 57,90 à vista</strong> — economia de <strong className="text-success">R$ 109,10</strong>
+                    </p>
+                  ) : (
+                    <p className="text-xs sm:text-sm text-muted-foreground mb-3">
+                      ou <strong className="text-foreground">R$ 57,90 à vista</strong> — menos que um delivery 🍔
+                    </p>
+                  )}
                   <ul className="space-y-1.5 mb-4 text-[12px] sm:text-sm">
                     {[
                       "Acesso vitalício no celular",
@@ -168,7 +184,9 @@ const Index = () => {
                       </li>
                     ))}
                   </ul>
-                  <CTAButton large>QUERO ELIMINAR 5KG EM 7 DIAS</CTAButton>
+                  <CTAButton large onClick={() => trackABConversion(HERO_AB_TEST_ID, "hero_cta")}>
+                    QUERO ELIMINAR 5KG EM 7 DIAS
+                  </CTAButton>
                   <p className="text-[10px] sm:text-[11px] text-center text-muted-foreground mt-2">
                     ✅ Acesso imediato • 🔒 Pagamento seguro • 💸 Risco zero
                   </p>
