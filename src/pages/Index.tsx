@@ -81,7 +81,7 @@ const Index = () => {
         <div className="max-w-5xl mx-auto flex items-center justify-center gap-2 sm:gap-3 flex-wrap text-center">
           <Flame className="w-4 h-4 text-accent shrink-0" />
           <span className="text-[11px] sm:text-sm font-semibold">Hoje por apenas</span>
-          <span className="text-xs sm:text-sm line-through opacity-70">R$87</span>
+          <span className="text-xs sm:text-sm line-through opacity-70">R$137</span>
           <span className="bg-accent text-accent-foreground font-black rounded-md px-2 py-0.5 text-sm sm:text-base shadow-sm">
             R$ 37,90
           </span>
@@ -165,7 +165,7 @@ const Index = () => {
                     ))}
                   </ul>
                   <div className="flex items-baseline justify-center gap-2 border-t border-border pt-3 mb-3">
-                    <span className="text-xs text-muted-foreground line-through">R$ 87</span>
+                    <span className="text-xs text-muted-foreground line-through">R$ 137</span>
                     <span className="text-xs text-muted-foreground">por</span>
                     <span className="text-xl sm:text-2xl font-black text-foreground leading-none">R$ 37,90</span>
                     <span className="text-xs text-muted-foreground">à vista</span>
@@ -223,7 +223,7 @@ const Index = () => {
                 <p className="text-[10px] sm:text-xs font-black text-pink uppercase tracking-wider">Simples assim</p>
                 <p className="text-sm sm:text-base font-black leading-tight">
                   Você recebe tudo por <span className="text-success">R$ 37,90</span>
-                  <span className="text-muted-foreground line-through font-semibold ml-1.5 text-xs">R$87</span>
+                  <span className="text-muted-foreground line-through font-semibold ml-1.5 text-xs">R$137</span>
                 </p>
               </div>
               <div className="text-right shrink-0">
@@ -776,7 +776,7 @@ const Index = () => {
               {/* Price anchoring */}
               <div className="border-t border-border pt-5 mb-5">
                 <p className="text-base text-muted-foreground mb-2">
-                  De <span className="line-through">R$ 87,00</span> por
+                  De <span className="line-through">R$ 137,00</span> por
                 </p>
                 <div className="flex items-baseline justify-center gap-2 mb-1">
                   <span className="text-2xl sm:text-3xl font-bold text-primary">12x de</span>
