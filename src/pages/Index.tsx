@@ -118,6 +118,28 @@ const Index = () => {
             </div>
           </div>
 
+          {/* VSL — vídeo de apresentação */}
+          <div className="mb-5 max-w-2xl mx-auto animate-fade-in">
+            <div className="relative rounded-2xl overflow-hidden shadow-card border-2 border-pink/30 bg-black aspect-video">
+              <video
+                src="/vsl.mp4"
+                controls
+                playsInline
+                preload="metadata"
+                poster={renanHero}
+                className="w-full h-full object-cover"
+              />
+            </div>
+            <div className="mt-3">
+              <CTAButton onClick={() => trackABConversion(HERO_AB_TEST_ID, "vsl_cta")}>
+                QUERO ENTRAR AGORA POR R$ 37,90
+              </CTAButton>
+              <p className="text-[10px] sm:text-[11px] text-center text-muted-foreground mt-1.5">
+                ✅ Acesso imediato • 🔒 Pagamento seguro • 💸 Garantia 7 dias
+              </p>
+            </div>
+          </div>
+
           {/* Hero card — gradient pink → purple with doctor */}
           <div className="relative rounded-3xl overflow-hidden shadow-card bg-gradient-to-br from-pink via-pink-deep to-primary animate-fade-in">
             <div className="absolute -top-20 -left-20 w-72 h-72 bg-pink-glow/30 rounded-full blur-3xl" aria-hidden />
