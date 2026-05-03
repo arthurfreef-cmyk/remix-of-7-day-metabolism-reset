@@ -141,50 +141,32 @@ const Index = () => {
                   data-ab-variant={heroVariant}
                   className="bg-white/95 text-foreground rounded-2xl p-4 sm:p-5 mb-4 shadow-card border-2 border-accent animate-scale-in"
                 >
-                  <div className="flex items-center justify-between gap-2 mb-3">
-                    <span className="inline-flex items-center gap-1 bg-destructive text-destructive-foreground text-[10px] sm:text-xs font-black px-2 py-1 rounded-full uppercase tracking-wide">
-                      <Flame className="w-3 h-3" /> Lote 0 · 92% vendido
+                  <div className="flex items-center gap-2 mb-3">
+                    <span className="inline-flex items-center gap-1 bg-pink-soft text-pink-deep text-[10px] sm:text-xs font-black px-2 py-1 rounded-full uppercase tracking-wide">
+                      <Gift className="w-3 h-3" /> O que você recebe
                     </span>
-                    {heroVariant === "A" ? (
-                      <span className="bg-success/15 text-success text-[10px] sm:text-xs font-black px-2 py-1 rounded-full">
-                        -77% OFF
-                      </span>
-                    ) : (
-                      <span className="bg-pink-soft text-pink-deep text-[10px] sm:text-xs font-black px-2 py-1 rounded-full">
-                        🍔 Menos que um delivery
-                      </span>
-                    )}
                   </div>
-                  <div className="flex items-baseline gap-2 mb-1">
-                    <span className="text-xs text-muted-foreground">De</span>
-                    <span className="text-sm text-muted-foreground line-through">R$ 167</span>
-                    <span className="text-xs text-muted-foreground">por apenas</span>
-                  </div>
-                  <div className="flex items-baseline gap-2 mb-2">
-                    <span className="text-base font-bold text-primary">12x</span>
-                    <span className="text-4xl sm:text-5xl font-black text-success leading-none">R$ 3,16</span>
-                  </div>
-                  {heroVariant === "A" ? (
-                    <p className="text-xs sm:text-sm text-muted-foreground mb-3">
-                      ou <strong className="text-foreground">R$ 37,90 à vista</strong> — economia de <strong className="text-success">R$ 129,10</strong>
-                    </p>
-                  ) : (
-                    <p className="text-xs sm:text-sm text-muted-foreground mb-3">
-                      ou <strong className="text-foreground">R$ 37,90 à vista</strong> — menos que um delivery 🍔
-                    </p>
-                  )}
-                  <ul className="space-y-1.5 mb-4 text-[12px] sm:text-sm">
+                  <ul className="space-y-2 mb-4 text-[13px] sm:text-sm">
                     {[
-                      "Acesso vitalício no celular",
-                      "Cardápio pronto + bônus exclusivos",
-                      "Garantia blindada de 7 dias",
+                      "Protocolo Jejum 5 em 7 completo",
+                      "Cardápio pronto dia a dia",
+                      "Pré-diagnóstico do Dr. Renan",
+                      "Áudios de mentalidade + e-book bônus",
+                      "Acesso vitalício pelo celular",
+                      "Garantia de 7 dias — risco zero",
                     ].map((t, i) => (
-                      <li key={i} className="flex items-center gap-2">
-                        <Check className="w-4 h-4 text-success shrink-0" strokeWidth={3} />
-                        <span className="text-foreground/90">{t}</span>
+                      <li key={i} className="flex items-start gap-2">
+                        <Check className="w-4 h-4 text-success shrink-0 mt-0.5" strokeWidth={3} />
+                        <span className="text-foreground/90 leading-snug">{t}</span>
                       </li>
                     ))}
                   </ul>
+                  <div className="flex items-baseline justify-center gap-2 border-t border-border pt-3 mb-3">
+                    <span className="text-xs text-muted-foreground line-through">R$ 167</span>
+                    <span className="text-xs text-muted-foreground">por</span>
+                    <span className="text-xl sm:text-2xl font-black text-foreground leading-none">R$ 37,90</span>
+                    <span className="text-xs text-muted-foreground">à vista</span>
+                  </div>
                   <CTAButton large onClick={() => trackABConversion(HERO_AB_TEST_ID, "hero_cta")}>
                     QUERO ELIMINAR 5KG EM 7 DIAS
                   </CTAButton>
