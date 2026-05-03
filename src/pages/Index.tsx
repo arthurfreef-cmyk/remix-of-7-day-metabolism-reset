@@ -13,6 +13,12 @@ import renanPerfil from "@/assets/renan-perfil.webp";
 import beforeAfter1 from "@/assets/before-after-1.jpg";
 import beforeAfter2 from "@/assets/before-after-2.jpg";
 import beforeAfter3 from "@/assets/before-after-3.jpg";
+import avatar1 from "@/assets/avatar-1.jpg";
+import avatar2 from "@/assets/avatar-2.jpg";
+import avatar3 from "@/assets/avatar-3.jpg";
+import avatar4 from "@/assets/avatar-4.jpg";
+import avatar5 from "@/assets/avatar-5.jpg";
+import avatar6 from "@/assets/avatar-6.jpg";
 import ExitPopup from "@/components/ExitPopup";
 import StickyCTA from "@/components/StickyCTA";
 import { useABTest, trackABConversion } from "@/hooks/useABTest";
@@ -356,7 +362,7 @@ const Index = () => {
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {[
               {
-                u: "mone.regina", t: "2 sem", c: "from-pink to-pink-glow",
+                u: "mone.regina", t: "2 sem", c: "from-pink to-pink-glow", img: avatar1,
                 parts: [
                   { type: "hl", text: "Eliminei 7,4 Kg" },
                   { type: "txt", text: " não tenho palavras para descrever o quanto esse desafio " },
@@ -366,7 +372,7 @@ const Index = () => {
                 likes: 248,
               },
               {
-                u: "crisaita19", t: "2 sem", c: "from-primary to-primary-glow",
+                u: "crisaita19", t: "2 sem", c: "from-primary to-primary-glow", img: avatar2,
                 parts: [
                   { type: "txt", text: "Perdi até hoje " },
                   { type: "hl", text: "5 quilos" },
@@ -377,7 +383,7 @@ const Index = () => {
                 likes: 412,
               },
               {
-                u: "mattospitta", t: "2 sem", c: "from-accent to-accent-glow",
+                u: "mattospitta", t: "2 sem", c: "from-accent to-accent-glow", img: avatar3,
                 parts: [
                   { type: "txt", text: "Foram " },
                   { type: "hl", text: "4kg a menos" },
@@ -388,7 +394,7 @@ const Index = () => {
                 likes: 187,
               },
               {
-                u: "carin.aguiar", t: "1 sem", c: "from-pink-deep to-pink",
+                u: "carin.aguiar", t: "1 sem", c: "from-pink-deep to-pink", img: avatar4,
                 parts: [
                   { type: "txt", text: "Estou me sentindo mto bem, dormindo bem e feliz pq " },
                   { type: "hl", text: "eliminei 4.500 sem passar fome" },
@@ -397,7 +403,7 @@ const Index = () => {
                 likes: 326,
               },
               {
-                u: "sandrarsbitencourt", t: "1 sem", c: "from-primary-deep to-primary",
+                u: "sandrarsbitencourt", t: "1 sem", c: "from-primary-deep to-primary", img: avatar5,
                 parts: [
                   { type: "txt", text: "Achei sensacional esta semana, " },
                   { type: "hl", text: "eliminei 5 quilos" },
@@ -408,7 +414,7 @@ const Index = () => {
                 likes: 521,
               },
               {
-                u: "silvanamariely", t: "1 sem", c: "from-pink to-accent",
+                u: "silvanamariely", t: "1 sem", c: "from-pink to-accent", img: avatar6,
                 parts: [
                   { type: "txt", text: "#Eu@magra2026 consegui fazer o desafio, " },
                   { type: "hl", text: "não senti fome e eliminei 4 kg" },
@@ -424,9 +430,15 @@ const Index = () => {
               >
                 <div className="flex items-center gap-2.5 mb-2.5">
                   <div className={`w-9 h-9 rounded-full bg-gradient-to-br ${d.c} p-[2px] shrink-0`}>
-                    <div className="w-full h-full rounded-full bg-card flex items-center justify-center font-black text-sm text-foreground">
-                      {d.u[0].toUpperCase()}
-                    </div>
+                    <img
+                      src={d.img}
+                      alt={d.u}
+                      width={36}
+                      height={36}
+                      loading="lazy"
+                      decoding="async"
+                      className="w-full h-full rounded-full object-cover bg-card"
+                    />
                   </div>
                   <div className="min-w-0 flex-1">
                     <div className="flex items-center gap-1">
