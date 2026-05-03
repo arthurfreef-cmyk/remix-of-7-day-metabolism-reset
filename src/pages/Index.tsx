@@ -119,7 +119,7 @@ const Index = () => {
           </div>
 
           {/* VSL — vídeo de apresentação */}
-          <div className="mb-5 max-w-2xl mx-auto animate-fade-in">
+          <div className="mb-4 max-w-xl mx-auto animate-fade-in">
             <div className="relative rounded-2xl overflow-hidden shadow-card border-2 border-pink/30 bg-black aspect-video">
               <video
                 src="/vsl.mp4"
@@ -130,9 +130,9 @@ const Index = () => {
                 className="w-full h-full object-cover"
               />
             </div>
-            <div className="mt-3">
+            <div className="mt-2.5">
               <CTAButton onClick={() => trackABConversion(HERO_AB_TEST_ID, "vsl_cta")}>
-                QUERO ENTRAR AGORA POR R$ 37,90
+                QUERO ELIMINAR 5KG EM 7 DIAS
               </CTAButton>
               <p className="text-[10px] sm:text-[11px] text-center text-muted-foreground mt-1.5">
                 ✅ Acesso imediato • 🔒 Pagamento seguro • 💸 Garantia 7 dias
