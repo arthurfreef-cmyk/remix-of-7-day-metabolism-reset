@@ -72,10 +72,15 @@ const Index = () => {
       <ExitPopup />
       <StickyCTA />
       {/* Top fixed banner */}
-      <div className="sticky top-0 z-50 bg-gradient-banner text-primary-foreground py-2 px-3 text-center text-xs sm:text-sm font-semibold overflow-hidden">
-        <div className="flex items-center justify-center gap-2 flex-wrap">
+      <div className="sticky top-0 z-50 bg-gradient-banner text-primary-foreground py-2 px-3 overflow-hidden">
+        <div className="max-w-5xl mx-auto flex items-center justify-center gap-2 sm:gap-3 flex-wrap text-center">
           <Flame className="w-4 h-4 text-accent shrink-0" />
-          <span>Sua melhor chance de emagrecer por menos de <span className="text-accent font-black">R$ 0,25 por dia</span> em 2026</span>
+          <span className="text-[11px] sm:text-sm font-semibold">Hoje por apenas</span>
+          <span className="text-xs sm:text-sm line-through opacity-70">R$167</span>
+          <span className="bg-accent text-accent-foreground font-black rounded-md px-2 py-0.5 text-sm sm:text-base shadow-sm">
+            R$ 57,90
+          </span>
+          <span className="hidden sm:inline text-xs opacity-90">ou 12x R$ 5,82</span>
         </div>
       </div>
 
