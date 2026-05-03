@@ -145,6 +145,9 @@ const Index = () => {
                     <span className="inline-flex items-center gap-1 bg-pink-soft text-pink-deep text-[10px] sm:text-xs font-black px-2 py-1 rounded-full uppercase tracking-wide">
                       <Gift className="w-3 h-3" /> O que você recebe
                     </span>
+                    <span className="inline-flex items-center gap-1 bg-destructive/10 text-destructive text-[10px] sm:text-xs font-black px-2 py-1 rounded-full uppercase tracking-wide ml-auto">
+                      <Flame className="w-3 h-3" /> Últimas vagas
+                    </span>
                   </div>
                   <ul className="space-y-2 mb-4 text-[13px] sm:text-sm">
                     {[
@@ -170,7 +173,10 @@ const Index = () => {
                   <CTAButton large onClick={() => trackABConversion(HERO_AB_TEST_ID, "hero_cta")}>
                     QUERO ELIMINAR 5KG EM 7 DIAS
                   </CTAButton>
-                  <p className="text-[10px] sm:text-[11px] text-center text-muted-foreground mt-2">
+                  <p className="text-[11px] sm:text-xs text-center font-bold text-destructive mt-2 inline-flex items-center justify-center gap-1 w-full">
+                    <Clock className="w-3 h-3" /> Oferta válida só hoje — preço sobe amanhã
+                  </p>
+                  <p className="text-[10px] sm:text-[11px] text-center text-muted-foreground mt-1">
                     ✅ Acesso imediato • 🔒 Pagamento seguro • 💸 Risco zero
                   </p>
                 </div>
