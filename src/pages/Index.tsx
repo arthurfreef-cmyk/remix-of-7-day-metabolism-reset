@@ -255,7 +255,7 @@ const Index = () => {
               </div>
               <div className="text-right shrink-0">
                 <p className="text-[10px] text-muted-foreground">menos de</p>
-                <p className="text-sm sm:text-base font-black text-pink leading-none">R$0,10/dia</p>
+                <p className="text-sm sm:text-base font-black text-pink leading-none">R$0,18/dia</p>
               </div>
             </div>
             <ul className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-xs sm:text-sm">
@@ -761,7 +761,7 @@ const Index = () => {
                   ou <strong className="text-foreground">R$ 67,00 à vista</strong>
                 </p>
                 <p className="text-xs font-bold text-primary mt-2">
-                  ⚡ Menos de R$ 0,10 por dia para mudar seu corpo
+                  ⚡ Menos de R$ 0,18 por dia para mudar seu corpo
                 </p>
               </div>
 

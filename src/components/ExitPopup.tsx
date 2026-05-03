@@ -114,7 +114,7 @@ const ExitPopup = () => {
                 ou <strong className="text-foreground">R$ 67,00 à vista</strong>
               </p>
               <p className="text-[11px] font-bold text-primary mt-1.5">
-                ⚡ Menos de R$ 0,10 por dia em 2026
+                ⚡ Menos de R$ 0,18 por dia em 2026
               </p>
             </div>
 
