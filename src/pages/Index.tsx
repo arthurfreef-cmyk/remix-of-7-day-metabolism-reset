@@ -147,7 +147,7 @@ const Index = () => {
                     </span>
                     {heroVariant === "A" ? (
                       <span className="bg-success/15 text-success text-[10px] sm:text-xs font-black px-2 py-1 rounded-full">
-                        -96% OFF
+                        -94% OFF
                       </span>
                     ) : (
                       <span className="bg-pink-soft text-pink-deep text-[10px] sm:text-xs font-black px-2 py-1 rounded-full">
