@@ -96,7 +96,7 @@ const Index = () => {
           <div className="mb-5">
             <div className="text-center mb-2">
               <span className="text-xs sm:text-sm font-black tracking-widest text-foreground/80">
-                PRIMEIRO LOTE
+                SEGUNDO LOTE
               </span>
             </div>
             <div className="relative h-8 sm:h-9 bg-muted rounded-full overflow-hidden border border-border shadow-inner">
@@ -105,7 +105,7 @@ const Index = () => {
                 style={{ width: "92%" }}
               >
                 <span className="text-[10px] sm:text-xs font-black text-white tracking-wider">
-                  1º LOTE
+                  2º LOTE
                 </span>
                 <span className="text-[10px] sm:text-xs font-black text-white tracking-wider">
                   92% VENDIDO
@@ -173,9 +173,9 @@ const Index = () => {
                   <CTAButton large onClick={() => trackABConversion(HERO_AB_TEST_ID, "hero_cta")}>
                     QUERO ELIMINAR 5KG EM 7 DIAS
                   </CTAButton>
-                  <p className="text-[11px] sm:text-xs text-center font-bold text-destructive mt-2 inline-flex items-center justify-center gap-1 w-full">
-                    <Clock className="w-3 h-3" /> Oferta válida só hoje — preço sobe amanhã
-                  </p>
+                <p className="text-[11px] sm:text-xs text-center font-bold text-destructive mt-2 inline-flex items-center justify-center gap-1 w-full">
+                  <Clock className="w-3 h-3" /> Próximo lote sobe para R$ 47,00
+                </p>
                   <p className="text-[10px] sm:text-[11px] text-center text-muted-foreground mt-1">
                     ✅ Acesso imediato • 🔒 Pagamento seguro • 💸 Risco zero
                   </p>
@@ -745,7 +745,7 @@ const Index = () => {
             {/* Top red banner */}
             <div className="bg-destructive text-destructive-foreground py-3 px-4 text-center">
               <span className="font-black text-sm sm:text-base tracking-wide uppercase">
-                🔥 Oferta Especial — Lote 0
+                🔥 Oferta Especial — 2º Lote
               </span>
             </div>
 
