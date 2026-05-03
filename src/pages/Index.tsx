@@ -213,7 +213,7 @@ const Index = () => {
                 src="/vsl.mp4"
                 controls
                 playsInline
-                preload="metadata"
+                preload="none"
                 poster={vslPoster}
                 className="w-full h-auto block"
               />
