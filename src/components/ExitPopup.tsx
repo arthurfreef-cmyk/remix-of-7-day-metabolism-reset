@@ -104,7 +104,7 @@ const ExitPopup = () => {
 
             <div className="bg-gradient-soft rounded-2xl p-3 sm:p-4 border border-primary/15 mb-4">
               <p className="text-xs text-muted-foreground">
-                De <span className="line-through">R$ 87,00</span> por
+                De <span className="line-through">R$ 137,00</span> por
               </p>
               <div className="flex items-baseline justify-center sm:justify-start gap-1.5">
                 <span className="text-base sm:text-lg font-bold text-primary">12x</span>
