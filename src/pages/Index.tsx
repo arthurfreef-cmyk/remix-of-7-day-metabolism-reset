@@ -173,9 +173,9 @@ const Index = () => {
           <div className="mt-6 max-w-2xl mx-auto bg-card rounded-2xl border-2 border-pink/20 shadow-soft p-4 sm:p-5 animate-fade-in">
             <div className="flex items-center justify-between gap-3 mb-3">
               <div>
-                <p className="text-[10px] sm:text-xs font-black text-pink uppercase tracking-wider">Fácil, rápido e sem risco</p>
+                <p className="text-[10px] sm:text-xs font-black text-pink uppercase tracking-wider">Simples assim</p>
                 <p className="text-sm sm:text-base font-black leading-tight">
-                  Tudo pronto por <span className="text-success">R$ 57,90</span>
+                  Você recebe tudo por <span className="text-success">R$ 57,90</span>
                   <span className="text-muted-foreground line-through font-semibold ml-1.5 text-xs">R$167</span>
                 </p>
               </div>
@@ -186,12 +186,12 @@ const Index = () => {
             </div>
             <ul className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-xs sm:text-sm">
               {[
-                "Passo a passo simples — só seguir",
-                "Cardápio pronto, sem pesar comida",
-                "Resultado já na 1ª semana",
-                "Sem academia, sem fome, sem remédio",
-                "Acesso imediato direto no celular",
-                "Garantia blindada de 7 dias — risco zero",
+                "É só abrir o celular e seguir",
+                "Já vem com o que comer cada dia",
+                "Em 7 dias você já vê diferença",
+                "Não precisa academia nem passar fome",
+                "Cai no seu e-mail na hora do pagamento",
+                "Não gostou? Devolvemos seu dinheiro",
               ].map((t, i) => (
                 <li key={i} className="flex items-start gap-1.5">
                   <Check className="w-3.5 h-3.5 text-success shrink-0 mt-0.5" />
@@ -200,7 +200,7 @@ const Index = () => {
               ))}
             </ul>
             <p className="mt-3 text-center text-[11px] sm:text-xs font-bold text-foreground/80">
-              Se não funcionar pra você, <span className="text-success">devolvemos 100% do seu dinheiro</span>. Você só tem a ganhar.
+              Por menos de um lanche você muda sua semana — e <span className="text-success">se não funcionar, é grátis</span>.
             </p>
           </div>
         </div>
