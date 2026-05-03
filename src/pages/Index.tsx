@@ -15,14 +15,18 @@ import beforeAfter2 from "@/assets/before-after-2.jpg";
 import beforeAfter3 from "@/assets/before-after-3.jpg";
 import ExitPopup from "@/components/ExitPopup";
 import StickyCTA from "@/components/StickyCTA";
+import { useABTest, trackABConversion } from "@/hooks/useABTest";
+
+const HERO_AB_TEST_ID = "hero_card_v1";
 
 const CHECKOUT_URL = "https://go.perfectpay.com.br/PPU38CQBC7U";
 
-const CTAButton = ({ children, large = false }: { children: React.ReactNode; large?: boolean }) => (
+const CTAButton = ({ children, large = false, onClick }: { children: React.ReactNode; large?: boolean; onClick?: () => void }) => (
   <a
     href={CHECKOUT_URL}
     target="_blank"
     rel="noopener noreferrer"
+    onClick={onClick}
     className={`inline-flex items-center justify-center gap-2 w-full ${
       large ? "text-lg sm:text-2xl py-5 sm:py-6 px-6" : "text-base sm:text-xl py-4 px-6"
     } font-extrabold uppercase rounded-2xl bg-gradient-cta text-accent-foreground shadow-cta animate-pulse-cta hover:scale-[1.02] transition-transform tracking-tight`}
@@ -67,6 +71,7 @@ const Countdown = () => {
 };
 
 const Index = () => {
+  const heroVariant = useABTest(HERO_AB_TEST_ID);
   return (
     <div className="min-h-screen bg-background text-foreground">
       <ExitPopup />
