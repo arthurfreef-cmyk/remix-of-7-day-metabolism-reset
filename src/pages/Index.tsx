@@ -120,15 +120,15 @@ const Index = () => {
           </div>
 
           {/* VSL — vídeo de apresentação */}
-          <div className="mb-4 max-w-xl mx-auto animate-fade-in">
-            <div className="relative rounded-2xl overflow-hidden shadow-card border-2 border-pink/30 bg-black aspect-video">
+          <div className="mb-4 max-w-sm mx-auto animate-fade-in">
+            <div className="relative rounded-2xl overflow-hidden shadow-card border-2 border-pink/30 bg-black">
               <video
                 src="/vsl.mp4"
                 controls
                 playsInline
                 preload="metadata"
                 poster={vslPoster}
-                className="w-full h-full object-cover"
+                className="w-full h-auto block"
               />
             </div>
             <div className="mt-2.5">
