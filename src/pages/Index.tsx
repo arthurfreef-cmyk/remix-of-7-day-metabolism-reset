@@ -745,7 +745,7 @@ const Index = () => {
             {/* Top red banner */}
             <div className="bg-destructive text-destructive-foreground py-3 px-4 text-center">
               <span className="font-black text-sm sm:text-base tracking-wide uppercase">
-                🔥 Oferta Especial — Lote 0
+                🔥 Oferta Especial — 2º Lote
               </span>
             </div>
 
