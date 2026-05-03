@@ -168,6 +168,38 @@ const Index = () => {
               </div>
             ))}
           </div>
+
+          {/* Mini value section — por que vale R$57,90 */}
+          <div className="mt-6 max-w-2xl mx-auto bg-card rounded-2xl border-2 border-pink/20 shadow-soft p-4 sm:p-5 animate-fade-in">
+            <div className="flex items-center justify-between gap-3 mb-3">
+              <div>
+                <p className="text-[10px] sm:text-xs font-black text-pink uppercase tracking-wider">Por que vale cada centavo</p>
+                <p className="text-sm sm:text-base font-black leading-tight">
+                  Tudo isso por <span className="text-success">R$ 57,90</span>
+                  <span className="text-muted-foreground line-through font-semibold ml-1.5 text-xs">R$167</span>
+                </p>
+              </div>
+              <div className="text-right shrink-0">
+                <p className="text-[10px] text-muted-foreground">menos de</p>
+                <p className="text-sm sm:text-base font-black text-pink leading-none">R$0,25/dia</p>
+              </div>
+            </div>
+            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-xs sm:text-sm">
+              {[
+                "Protocolo completo do Dr. Renan",
+                "Cardápio pronto dia a dia",
+                "Acesso vitalício no celular",
+                "Bônus exclusivos inclusos",
+                "7 dias de garantia total",
+                "Suporte para tirar dúvidas",
+              ].map((t, i) => (
+                <li key={i} className="flex items-start gap-1.5">
+                  <Check className="w-3.5 h-3.5 text-success shrink-0 mt-0.5" />
+                  <span className="text-foreground/90 leading-tight">{t}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </header>
 
