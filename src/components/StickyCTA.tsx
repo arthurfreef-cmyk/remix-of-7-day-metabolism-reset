@@ -28,7 +28,7 @@ const StickyCTA = () => {
       <div className="max-w-md mx-auto pointer-events-auto">
         <div className="bg-card border-2 border-primary/30 rounded-2xl shadow-card p-2.5 flex items-center gap-2.5 animate-fade-in">
           <div className="hidden xs:flex flex-col leading-tight shrink-0 pl-1">
-            <span className="text-[10px] text-muted-foreground line-through">R$67</span>
+            <span className="text-[10px] text-muted-foreground line-through">R$87</span>
             <span className="text-base font-black text-success leading-none">R$37,90</span>
             <span className="text-[9px] font-bold text-pink inline-flex items-center gap-0.5">
               <Flame className="w-2.5 h-2.5" /> {spots} vagas
