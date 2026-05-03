@@ -80,7 +80,7 @@ const Index = () => {
           <span className="bg-accent text-accent-foreground font-black rounded-md px-2 py-0.5 text-sm sm:text-base shadow-sm">
             R$ 57,90
           </span>
-          <span className="hidden sm:inline text-xs opacity-90">ou 12x R$ 5,82</span>
+          <span className="hidden sm:inline text-xs opacity-90">ou 12x R$ 5,93</span>
         </div>
       </div>
 
@@ -426,9 +426,9 @@ const Index = () => {
       <section className="py-12 sm:py-16 px-4 bg-background">
         <div className="max-w-2xl mx-auto">
           <h2 className="text-2xl sm:text-4xl font-black text-center mb-3">
-            Você se identifica com isso? 😣
+            Se isso parece com você, tem solução 💜
           </h2>
-          <p className="text-center text-muted-foreground mb-8">Marque tudo que acontece com você:</p>
+          <p className="text-center text-muted-foreground mb-8">A boa notícia: dá pra mudar em 7 dias.</p>
           <div className="space-y-3">
             {[
               "Sua barriga não diminui por nada",
@@ -446,7 +446,7 @@ const Index = () => {
             ))}
           </div>
           <p className="text-center mt-8 font-bold text-base sm:text-lg">
-            Se você marcou pelo menos UM, continue lendo — isso é pra você. 👇
+            Calma — não é sua culpa. E em 7 dias você pode virar esse jogo. 👇
           </p>
         </div>
       </section>
@@ -543,11 +543,11 @@ const Index = () => {
       <section className="py-12 sm:py-16 px-4 bg-background">
         <div className="max-w-2xl mx-auto">
           <div className="text-center mb-8">
-            <span className="text-xs sm:text-sm font-bold text-primary uppercase tracking-wider">🧠 O Mecanismo</span>
+            <span className="text-xs sm:text-sm font-bold text-primary uppercase tracking-wider">🧠 Por que não emagrece</span>
             <h2 className="text-2xl sm:text-4xl font-black mt-2">
-              Existe um processo silencioso no seu corpo:
+              Seu corpo está <span className="text-primary">guardando gordura</span> em vez de queimar
             </h2>
-            <p className="text-xl sm:text-3xl font-black text-primary mt-3">Resistência Insulínica</p>
+            <p className="text-base sm:text-lg text-muted-foreground mt-3">É um “botão travado” no metabolismo — e o jejum certo destrava em poucos dias.</p>
           </div>
           <div className="grid sm:grid-cols-3 gap-4">
             {[
@@ -611,7 +611,7 @@ const Index = () => {
                 icon: Headphones,
                 color: "pink",
                 title: "Suporte Completo",
-                desc: "1 ano de acesso + material completo + suporte para integrar o jejum à sua rotina.",
+                desc: "Acesso vitalício + material completo + suporte para integrar o jejum à sua rotina.",
               },
               {
                 icon: ClipboardList,
@@ -709,7 +709,7 @@ const Index = () => {
 
               <ul className="space-y-3 mb-6 text-left">
                 {[
-                  "Curso completo Desafio Jejum 5 em 7 (1 ano de acesso)",
+                  "Curso completo Desafio Jejum 5 em 7 (acesso vitalício)",
                   "Dieta personalizada baseada no seu perfil",
                   "Pré-diagnóstico médico individualizado",
                   "E-book: O Plano Perfeito do Emagrecimento Definitivo",
@@ -739,7 +739,7 @@ const Index = () => {
                   ou <strong className="text-foreground">R$ 57,90 à vista</strong>
                 </p>
                 <p className="text-xs font-bold text-primary mt-2">
-                  ⚡ Menos de R$ 0,16 por dia em 2026
+                  ⚡ Menos de R$ 0,20 por dia para mudar seu corpo
                 </p>
               </div>
 
@@ -804,13 +804,13 @@ const Index = () => {
           <div className="grid sm:grid-cols-2 gap-4 mb-8 text-left">
             <div className="bg-primary-deep/40 rounded-2xl p-5 border border-primary-foreground/10">
               <X className="w-6 h-6 text-destructive mb-2" />
-              <p className="font-bold">Continuar do jeito que está</p>
-              <p className="text-sm opacity-80 mt-1">Frustrado, cansado, sem energia.</p>
+              <p className="font-bold">Deixar pra segunda</p>
+              <p className="text-sm opacity-80 mt-1">…que nunca chega. E nada muda.</p>
             </div>
             <div className="bg-accent text-accent-foreground rounded-2xl p-5 border-2 border-accent-glow">
               <Heart className="w-6 h-6 mb-2" />
-              <p className="font-bold">Testar um método simples</p>
-              <p className="text-sm mt-1">Que pode mudar seu corpo em 7 dias.</p>
+              <p className="font-bold">Começar hoje, sem risco</p>
+              <p className="text-sm mt-1">7 dias pra ver resultado — ou seu dinheiro de volta.</p>
             </div>
           </div>
           <CTAButton large>SIM, QUERO MINHA TRANSFORMAÇÃO</CTAButton>
