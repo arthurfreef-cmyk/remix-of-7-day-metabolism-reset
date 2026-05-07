@@ -158,7 +158,7 @@ const Index = () => {
                     {[
                       "Protocolo Jejum 5 em 7 completo",
                       "Cardápio pronto dia a dia",
-                      "Pré-diagnóstico do Dr. Renan",
+                      "Pré-diagnóstico do Dr. Victor",
                       "Áudios de mentalidade + e-book bônus",
                       "Acesso vitalício pelo celular",
                       "Garantia de 7 dias — risco zero",
@@ -191,7 +191,7 @@ const Index = () => {
               <div className="relative md:h-full flex items-end justify-center md:justify-end overflow-hidden">
                 <img
                   src={renanHero}
-                  alt="Dr. Renan Botelho — especialista em emagrecimento feminino"
+                  alt="Dr. Victor Dessani — especialista em emagrecimento feminino"
                   width={720}
                   height={720}
                   loading="eager"
@@ -200,7 +200,7 @@ const Index = () => {
                   className="relative w-full max-w-xs sm:max-w-sm md:max-w-full md:h-full md:w-full object-contain object-bottom drop-shadow-2xl animate-scale-in"
                 />
                 <div className="absolute top-4 right-4 inline-flex items-center gap-1.5 bg-white text-pink-deep px-3 py-1 rounded-full text-[10px] sm:text-xs font-black shadow-lg">
-                  <Stethoscope className="w-3.5 h-3.5" /> DR. RENAN BOTELHO
+                  <Stethoscope className="w-3.5 h-3.5" /> DR. VICTOR DESSANI
                 </div>
               </div>
             </div>
@@ -330,7 +330,7 @@ const Index = () => {
                   { type: "txt", text: "gente eu to chocada… " },
                   { type: "hl", text: "eliminei 7,4kg" },
                   { type: "txt", text: " em pouco mais de 2 semanas 😭 nunca achei q ia conseguir, minha auto estima voltou, " },
-                  { type: "hl", text: "obrigada dr renan 🙏🏼" },
+                  { type: "hl", text: "obrigada dr victor 🙏🏼" },
                 ],
                 likes: 248,
               },
@@ -504,7 +504,7 @@ const Index = () => {
                 <BadgeCheck className="w-4 h-4" /> QUEM CRIOU O MÉTODO
               </div>
               <h2 className="text-3xl sm:text-5xl font-black mb-3 leading-tight">
-                Sou <span className="text-doctor">Dr. Renan Botelho</span>
+                Sou <span className="text-doctor">Dr. Victor Dessani</span>
               </h2>
               <p className="text-base sm:text-lg text-muted-foreground mb-6">
                 Médico especialista em <strong className="text-foreground">emagrecimento feminino há mais de 6 anos</strong>, com mais de <strong className="text-foreground">300 mil mulheres</strong> atendidas e transformadas — muitas delas após anos lutando contra a balança sem resultado.
@@ -535,7 +535,7 @@ const Index = () => {
               <div className="relative">
                 <img
                   src={renanPerfil}
-                  alt="Dr. Renan Botelho — perfil"
+                  alt="Dr. Victor Dessani — perfil"
                   loading="lazy"
                   decoding="async"
                   width={720}
@@ -547,7 +547,7 @@ const Index = () => {
                     <Stethoscope className="w-4 h-4 text-white" />
                   </div>
                   <div className="text-left">
-                    <div className="text-xs font-black leading-tight">Dr. Renan Botelho</div>
+                    <div className="text-xs font-black leading-tight">Dr. Victor Dessani</div>
                     <div className="text-[10px] text-muted-foreground leading-tight">Especialista em emagrecimento</div>
                   </div>
                 </div>
@@ -556,7 +556,7 @@ const Index = () => {
           </div>
 
           <div className="max-w-md mx-auto mt-10">
-            <CTAButton>COMEÇAR AGORA COM O DR. RENAN</CTAButton>
+            <CTAButton>COMEÇAR AGORA COM O DR. VICTOR</CTAButton>
           </div>
         </div>
       </section>
@@ -735,7 +735,7 @@ const Index = () => {
                   "Dieta personalizada baseada no seu perfil",
                   "Pré-diagnóstico médico individualizado",
                   "E-book: O Plano Perfeito do Emagrecimento Definitivo",
-                  "Áudios transformadores do Dr. Renan",
+                  "Áudios transformadores do Dr. Victor",
                   "Suporte completo durante o desafio",
                   "Protocolo para eliminar até 5kg em 7 dias",
                 ].map((t, i) => (
@@ -894,7 +894,7 @@ const Index = () => {
               { icon: Shield, t: "Garantia de 7 dias", s: "100% do dinheiro de volta" },
               { icon: Zap, t: "Acesso imediato", s: "Login por e-mail na hora" },
               { icon: BadgeCheck, t: "Compra protegida", s: "Pagamento criptografado SSL" },
-              { icon: Stethoscope, t: "Aprovado pelo Dr. Renan", s: "CRM-MG 71.025" },
+              { icon: Stethoscope, t: "Aprovado pelo Dr. Victor", s: "CRM-MG 71.025" },
             ].map((b, i) => {
               const Ic = b.icon;
               return (
@@ -931,7 +931,7 @@ const Index = () => {
 
       <footer className="py-8 px-4 bg-background border-t border-border">
         <div className="max-w-3xl mx-auto text-center text-xs text-muted-foreground space-y-1.5 pb-20 sm:pb-0">
-          <p className="font-bold text-foreground">Desafio Jejum 5 em 7 — Dr. Renan Botelho</p>
+          <p className="font-bold text-foreground">Desafio Jejum 5 em 7 — Dr. Victor Dessani</p>
           <p>CNPJ 48.231.704/0001-58 · Suporte: contato@desafiojejumrenan.store</p>
           <p>
             Este produto não substitui acompanhamento médico ou nutricional. Resultados podem variar de pessoa para pessoa.
