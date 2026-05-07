@@ -84,7 +84,7 @@ const ExitPopup = () => {
           <div className="relative bg-gradient-to-br from-pink-soft to-primary/10 flex items-end justify-center pt-4 sm:pt-6">
             <img
               src={renanExit}
-              alt="Dr. Renan pedindo um minuto"
+              alt="Dr. Victor pedindo um minuto"
               width={640}
               height={768}
               loading="lazy"
