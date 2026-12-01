@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { X, Shield, Clock, Flame, ChevronRight } from "lucide-react";
-import renanExit from "@/assets/renan-exit.png";
+import renanExit from "@/assets/renan-exit.png";\nimport { trackMetaEvent } from "@/lib/metaPixel";
 
 const STORAGE_KEY = "exit_popup_shown_v1";
 
