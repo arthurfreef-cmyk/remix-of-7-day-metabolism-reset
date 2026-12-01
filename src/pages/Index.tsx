@@ -20,7 +20,7 @@ import avatar6 from "@/assets/avatar-6.jpg";
 import ExitPopup from "@/components/ExitPopup";
 import StickyCTA from "@/components/StickyCTA";
 import { useABTest, trackABConversion } from "@/hooks/useABTest";
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";\nimport { trackMetaEvent } from "@/lib/metaPixel";
 
 const HERO_AB_TEST_ID = "hero_card_v1";
 
@@ -31,7 +31,7 @@ const scrollToPurchase = () => {
 const CTAButton = ({ children, large = false, onClick }: { children: React.ReactNode; large?: boolean; onClick?: () => void }) => (
   <button
     type="button"
-    onClick={() => { scrollToPurchase(); onClick?.(); }}
+    onClick={() => { trackMetaEvent("ClickPurchaseCTA", { content_name: "Desafio Jejum 5 em 7", currency: "BRL", value: 67 }, true); scrollToPurchase(); onClick?.(); }}
     className={`inline-flex items-center justify-center gap-2 w-full ${
       large ? "text-lg sm:text-2xl py-5 sm:py-6 px-6" : "text-base sm:text-xl py-4 px-6"
     } font-extrabold uppercase rounded-2xl bg-gradient-cta text-accent-foreground shadow-cta animate-pulse-cta hover:scale-[1.02] transition-transform tracking-tight`}
