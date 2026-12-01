@@ -101,7 +101,7 @@ const Index = () => {
           <div className="mb-5">
             <div className="text-center mb-2">
               <span className="text-xs sm:text-sm font-black tracking-widest text-foreground/80">
-                SEGUNDO LOTE
+                PRIMEIRO LOTE
               </span>
             </div>
             <div className="relative h-8 sm:h-9 bg-muted rounded-full overflow-hidden border border-border shadow-inner">
@@ -110,7 +110,7 @@ const Index = () => {
                 style={{ width: "92%" }}
               >
                 <span className="text-[10px] sm:text-xs font-black text-white tracking-wider">
-                  2º LOTE
+                  1º LOTE
                 </span>
                 <span className="text-[10px] sm:text-xs font-black text-white tracking-wider">
                   92% VENDIDO
@@ -720,7 +720,7 @@ const Index = () => {
             {/* Top red banner */}
             <div className="bg-destructive text-destructive-foreground py-3 px-4 text-center">
               <span className="font-black text-sm sm:text-base tracking-wide uppercase">
-                🔥 Oferta Especial — 2º Lote
+                🔥 Oferta Especial — 1º Lote
               </span>
             </div>
 
