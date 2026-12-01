@@ -1,8 +1,6 @@
 import { useEffect, useState } from "react";
 import { ChevronRight, Flame } from "lucide-react";
 
-const CHECKOUT_URL = "https://go.perfectpay.com.br/PPU38CQBC7U";
-
 const StickyCTA = () => {
   const [show, setShow] = useState(false);
   const [spots, setSpots] = useState(37);
@@ -34,15 +32,14 @@ const StickyCTA = () => {
               <Flame className="w-2.5 h-2.5" /> {spots} vagas
             </span>
           </div>
-          <a
-            href={CHECKOUT_URL}
-            target="_blank"
-            rel="noopener noreferrer"
+          <button
+            type="button"
+            onClick={() => document.getElementById("purchase")?.scrollIntoView({ behavior: "smooth", block: "start" })}
             className="flex-1 inline-flex items-center justify-center gap-1.5 py-3 px-3 font-extrabold uppercase rounded-xl bg-gradient-cta text-accent-foreground shadow-cta animate-pulse-cta text-sm tracking-tight"
           >
             Quero entrar agora
             <ChevronRight className="w-4 h-4 shrink-0" />
-          </a>
+          </button>
         </div>
       </div>
     </div>
