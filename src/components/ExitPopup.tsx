@@ -131,6 +131,7 @@ const ExitPopup = () => {
             <button
               type="button"
               onClick={() => {
+                trackMetaEvent("ClickPurchaseCTA", { placement: "exit_popup", currency: "BRL", value: 67 }, true);
                 setOpen(false);
                 document.getElementById("purchase")?.scrollIntoView({ behavior: "smooth", block: "start" });
               }}
