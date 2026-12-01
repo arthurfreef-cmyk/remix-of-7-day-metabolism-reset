@@ -24,14 +24,14 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 
 const HERO_AB_TEST_ID = "hero_card_v1";
 
-const CHECKOUT_URL = "https://go.perfectpay.com.br/PPU38CQBC7U";
+const scrollToPurchase = () => {
+  document.getElementById("purchase")?.scrollIntoView({ behavior: "smooth", block: "start" });
+};
 
 const CTAButton = ({ children, large = false, onClick }: { children: React.ReactNode; large?: boolean; onClick?: () => void }) => (
-  <a
-    href={CHECKOUT_URL}
-    target="_blank"
-    rel="noopener noreferrer"
-    onClick={onClick}
+  <button
+    type="button"
+    onClick={() => { scrollToPurchase(); onClick?.(); }}
     className={`inline-flex items-center justify-center gap-2 w-full ${
       large ? "text-lg sm:text-2xl py-5 sm:py-6 px-6" : "text-base sm:text-xl py-4 px-6"
     } font-extrabold uppercase rounded-2xl bg-gradient-cta text-accent-foreground shadow-cta animate-pulse-cta hover:scale-[1.02] transition-transform tracking-tight`}
@@ -714,7 +714,7 @@ const Index = () => {
       </section>
 
       {/* OFFER */}
-      <section className="py-12 sm:py-16 px-4 bg-gradient-soft">
+      <section id="purchase" className="py-12 sm:py-16 px-4 bg-gradient-soft scroll-mt-6">
         <div className="max-w-lg mx-auto">
           <div className="bg-card rounded-3xl shadow-card border-2 border-primary/20 overflow-hidden">
             {/* Top red banner */}
