@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
-import { ChevronRight, Flame } from "lucide-react";\nimport { trackMetaEvent } from "@/lib/metaPixel";
+import { ChevronRight, Flame } from "lucide-react";
+import { trackMetaEvent } from "@/lib/metaPixel";
 
 const StickyCTA = () => {
   const [show, setShow] = useState(false);

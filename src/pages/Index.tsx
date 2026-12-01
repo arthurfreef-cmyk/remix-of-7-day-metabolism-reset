@@ -20,7 +20,8 @@ import avatar6 from "@/assets/avatar-6.jpg";
 import ExitPopup from "@/components/ExitPopup";
 import StickyCTA from "@/components/StickyCTA";
 import { useABTest, trackABConversion } from "@/hooks/useABTest";
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";\nimport { trackMetaEvent } from "@/lib/metaPixel";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
+import { trackMetaEvent } from "@/lib/metaPixel";
 
 const HERO_AB_TEST_ID = "hero_card_v1";
 
@@ -38,7 +39,7 @@ const CTAButton = ({ children, large = false, onClick }: { children: React.React
   >
     {children}
     <ChevronRight className="w-5 h-5 sm:w-6 sm:h-6 shrink-0" />
-  </a>
+  </button>
 );
 
 const Countdown = () => {
