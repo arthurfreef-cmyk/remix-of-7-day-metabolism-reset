@@ -179,7 +179,7 @@ const Index = () => {
                     QUERO ELIMINAR 5KG EM 7 DIAS
                   </CTAButton>
                 <p className="text-[11px] sm:text-xs text-center font-bold text-destructive mt-2 inline-flex items-center justify-center gap-1 w-full">
-                  <Clock className="w-3 h-3" /> Próximo lote sobe para R$ 87,00
+                  <Clock className="w-3 h-3" /> Próximo lote sobe para R$ 97,00
                 </p>
                   <p className="text-[10px] sm:text-[11px] text-center text-muted-foreground mt-1">
                     ✅ Acesso imediato • 🔒 Pagamento seguro • 💸 Risco zero

@@ -26,7 +26,7 @@ const OFFER_FILES = [
 
 const CURRENT_PRICE = "67,00"; // R$ 67,00 à vista
 const ANCHOR_PRICE = "197"; // R$ 197,00 riscado
-const NEXT_LOT_PRICE = "87,00"; // próximo lote
+const NEXT_LOT_PRICE = "97,00"; // próximo lote
 
 // Prices that used to be the offer and must never reappear.
 const STALE_PRICES = ["57,90", "57.90", "37,90", "37.90", "47,00"];
@@ -60,9 +60,10 @@ describe("offer consistency", () => {
     const match = src.match(/Próximo lote sobe para R\$\s*(\d+)(?:,(\d{2}))?/);
     expect(match, "urgency line 'Próximo lote sobe para R$ ...' not found").not.toBeNull();
 
-    const nextLot = Number(`${match![1]}.${match![2] ?? "00"}`);
+    if (!match) throw new Error("Next-lot price not found");
+    const nextLot = Number(`${match[1]}.${match[2] ?? "00"}`);
     expect(nextLot, "next-lot price must be higher than today's price").toBeGreaterThan(67);
-    expect(nextLot).toBe(87);
+    expect(nextLot).toBe(97);
     expect(src).toContain(NEXT_LOT_PRICE);
   });
 
