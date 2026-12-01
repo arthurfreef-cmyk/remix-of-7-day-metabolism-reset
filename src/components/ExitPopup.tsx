@@ -2,7 +2,6 @@ import { useEffect, useState } from "react";
 import { X, Shield, Clock, Flame, ChevronRight } from "lucide-react";
 import renanExit from "@/assets/renan-exit.png";
 
-const CHECKOUT_URL = "https://go.perfectpay.com.br/PPU38CQBC7U";
 const STORAGE_KEY = "exit_popup_shown_v1";
 
 const ExitPopup = () => {
@@ -129,16 +128,17 @@ const ExitPopup = () => {
               </div>
             </div>
 
-            <a
-              href={CHECKOUT_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => setOpen(false)}
+            <button
+              type="button"
+              onClick={() => {
+                setOpen(false);
+                document.getElementById("purchase")?.scrollIntoView({ behavior: "smooth", block: "start" });
+              }}
               className="inline-flex items-center justify-center gap-2 w-full text-base sm:text-lg py-4 px-5 font-extrabold uppercase rounded-2xl bg-gradient-cta text-accent-foreground shadow-cta animate-pulse-cta hover:scale-[1.02] transition-transform tracking-tight"
             >
               QUERO ACESSAR AGORA
               <ChevronRight className="w-5 h-5 shrink-0" />
-            </a>
+            </button>
 
             <div className="flex items-center justify-center sm:justify-start gap-3 mt-3 text-[11px] text-muted-foreground">
               <span className="inline-flex items-center gap-1">✅ Acesso imediato</span>
