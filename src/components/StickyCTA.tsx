@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { ChevronRight, Flame } from "lucide-react";
+import { ChevronRight, Flame } from "lucide-react";\nimport { trackMetaEvent } from "@/lib/metaPixel";
 
 const StickyCTA = () => {
   const [show, setShow] = useState(false);
@@ -34,7 +34,7 @@ const StickyCTA = () => {
           </div>
           <button
             type="button"
-            onClick={() => document.getElementById("purchase")?.scrollIntoView({ behavior: "smooth", block: "start" })}
+            onClick={() => { trackMetaEvent("ClickPurchaseCTA", { placement: "sticky", currency: "BRL", value: 67 }, true); document.getElementById("purchase")?.scrollIntoView({ behavior: "smooth", block: "start" }); }}
             className="flex-1 inline-flex items-center justify-center gap-1.5 py-3 px-3 font-extrabold uppercase rounded-xl bg-gradient-cta text-accent-foreground shadow-cta animate-pulse-cta text-sm tracking-tight"
           >
             Quero entrar agora
